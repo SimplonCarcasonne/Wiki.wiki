@@ -22,7 +22,7 @@ JS Introduction:
 - Fonctions du language: prompt et alert
 - Fonctions défini par l'utilisateur, définition et utilisation
 - Exercice Calculatrice
-- Structures de controle, If et type bool, While ( attention au boucles infinies )
+- Structures de controle, If et type bool, While ( attention aux boucles infinies )
 - Exercice: Trouver le Juste prix ( définition prix à trouver, puis itération sur proposition de prix...)
 
 ## Mercredi : 
