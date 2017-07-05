@@ -8,6 +8,7 @@ Apprendre à lire la doc #RTFM
 
 ## Lundi : 
 
+- HTML & CSS
 - Faite votre propre CV web en HTML ! 
 - Défi intégration. [Demo](https://github.com/SimplonCarcasonne/correction-exercice-03-07-2017)
 
@@ -35,4 +36,6 @@ JS Suite:
 Git:
 - Fork
 
-## Mercredi : 
+## Jeudi : 
+
+JQuery:
