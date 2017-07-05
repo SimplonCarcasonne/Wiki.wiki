@@ -14,7 +14,15 @@ Apprendre à lire la doc #RTFM
 
 ## Mardi : 
 
-- Introduction JS : Les variables, les boucles, les types de données
+Introduction JS:
+
+- Les variables, types de données ( string et number ), camelCase, mots du language...
+- Opérateurs, comportement de l'opérateur + quand exécuté sur opérandes string et number
+- Fonctions du language: prompt et alert
+- Fonctions défini par l'utilisateur, définition et utilisation
+- Exercice Calculatrice
+- Structures de controle
+- Exercice: Trouver le Juste prix ( définition prix à trouver, puis itération sur proposition de prix...)
 
 ## Mercredi : 
 
