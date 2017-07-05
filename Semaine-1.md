@@ -15,7 +15,7 @@ Apprendre à travailler en équipe #PAIR PROGRAMMING
 - Installation d'Ubuntu
 - Installation Slack
 
-## Vendredi : 
+## Vendredi ( Début prairie ): 
 
 - Chercher l'information google
 - Découverte des ligne de commande: pwd, ls, cd, mkdir, touch, >, >>, head, tail, cat, rm, mv, cp, man
