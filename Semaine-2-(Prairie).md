@@ -14,17 +14,25 @@ Apprendre à lire la doc #RTFM
 
 ## Mardi : 
 
-Introduction JS:
+JS Introduction:
 
 - Les variables, types de données ( string et number ), camelCase, mots du language...
 - Opérateurs, comportement de l'opérateur + quand exécuté sur opérandes string et number
 - Fonctions du language: prompt et alert
 - Fonctions défini par l'utilisateur, définition et utilisation
 - Exercice Calculatrice
-- Structures de controle
+- Structures de controle, If et type bool, While ( attention au boucles infinies )
 - Exercice: Trouver le Juste prix ( définition prix à trouver, puis itération sur proposition de prix...)
 
 ## Mercredi : 
 
+JS Suite:
+- Synthese rapide de ce qui a été vu la veille
+- Tableaux
 - Et si on jouez avec les tableaux : [Exercice](https://github.com/SimplonCarcasonne/JS-exercice/tree/master/array)
+- DOM 
 
+Git:
+- Fork
+
+## Mercredi : 
