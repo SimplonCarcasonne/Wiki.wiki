@@ -9,14 +9,18 @@ Apprendre à rechercher des informations #LEARNING BY DÉMERDEZ VOUS
 Apprendre à travailler en équipe #PAIR PROGRAMMING
 
 
-## Jeudi : 
+## Jeudi ( Après-midi de rentrée ): 
 
-- Présentation du programme,
-- Installation d'Ubuntu.
+- Présentation du programme
+- Installation d'Ubuntu
+- Installation Slack
 
 ## Vendredi : 
 
-- Découverte des ligne de commande,
+- Chercher l'information google
+- Découverte des ligne de commande: pwd, ls, cd, mkdir, touch, >, >>, head, tail, cat, rm, mv, cp, man
+- Arborescence linux, chemin relatif, absolu
+- Installation editeur Sublime Text 3
 - Git & Github
 
    
