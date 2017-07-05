@@ -47,4 +47,5 @@ Recaptitulation semaine
 Mini projet complet en groupe:
 
 * puce 1
+* puce 1
 ** puce 2
