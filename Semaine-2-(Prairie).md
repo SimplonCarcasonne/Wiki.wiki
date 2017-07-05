@@ -42,10 +42,14 @@ JQuery:
 
 ## Vendredi : 
 
-Recaptitulation semaine
-
+Recap semaine:
+* 30 minutes
+    
 Mini projet complet en groupe:
-
-* puce 1
-* puce 1
-** puce 2
+* Groupe de 2 ou 3 fait aléatoirement
+* Choix d'un projet
+* Spécification Wireframe papier crayon
+* Répartition du travail
+* Création d'un repos commun
+* Développement et tests
+* 15h30 Mise en ligne sur Github page
