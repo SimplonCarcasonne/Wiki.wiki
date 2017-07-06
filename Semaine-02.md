@@ -31,7 +31,7 @@ JS Suite:
 - Synthese rapide de ce qui a été vu la veille
 - Tableaux
 - Et si on jouez avec les tableaux : [Exercice](https://github.com/SimplonCarcasonne/JS-exercice/tree/master/array)
-- DOM 
+- Accès au DOM en Js natif
 
 Git:
 - Fork
@@ -39,6 +39,10 @@ Git:
 ## Jeudi : 
 
 JQuery:
+
+* Installation node js et npm
+* Charger la librairie Jquery avec npm
+* Accès au DOM avec Jquery
 
 ## Vendredi : 
 
