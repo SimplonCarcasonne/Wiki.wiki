@@ -15,24 +15,20 @@
 * Défi [intégration web](https://github.com/SimplonTlse02/prairie/blob/master/defi_integration.md)
 * Introduction au Pair-Programming
 
-***
 
 ## Mardi
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
 * Découverte de la méthode Pomodoro
 
-***
 
 ## Mercredi
 * Défi de [recherche d'information](https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md)
 
-***
 
 ## Jeudi
 * Suite des projets
 * Revue de code
 
-***
 
 ## Exploration
 ### Pastille du numérique 
