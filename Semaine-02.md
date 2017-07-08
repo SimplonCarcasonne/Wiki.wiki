@@ -51,10 +51,10 @@ JQuery:
 	* Limites du cycle en V
 	* Rédaction du Manifeste Agile
 	* Méthodes Agiles, présentation de Scrum
-* Défi [intégration par équipe](https://github.com/SimplonCarcasonne/defi-restaurant/defi_restaurant.md)
+* Défi [intégration par équipe](https://github.com/SimplonCarcasonne/defi-restaurant/blob/master/defi_restaurant.md)
 * Introduction au Scrum Board ( Kanban )
 	* [Wikipédia](https://en.wikipedia.org/wiki/Kanban_(development))
-	* [Kanban board](https://en.wikipedia.org/wiki/Kanban_board)
+	* [Kanban board](hhttps://github.com/SimplonCarcasonne/defi-restaurant/blob/master/defi_restaurant.mdttps://en.wikipedia.org/wiki/Kanban_board)
 	* [What is kanban](http://kanbanblog.com/explained/)
 	* [Kanban](https://www.atlassian.com/agile/kanban)
 	* [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
