@@ -16,3 +16,5 @@ Apprendre à travailler en équipe #PAIR PROGRAMMING
 ## Mercredi
 
 ## Jeudi ( Fin Prairie ): 
+
+* J'ai réussi à pusher
