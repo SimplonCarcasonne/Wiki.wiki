@@ -10,15 +10,12 @@
 
 
 ## Lundi
-* Restitution des projets CV
-	* [60 conseils](http://www.conseilsmarketing.com/techniques-de-ventes/60-conseils-pour-reussir-vos-presentation-orales)
-* Défi [intégration web](https://github.com/SimplonTlse02/prairie/blob/master/defi_integration.md)
-* Introduction au Pair-Programming
+* Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
+* Découverte de la méthode Pomodoro
 
 
 ## Mardi
-* Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
-* Découverte de la méthode Pomodoro
+* A définir...
 
 
 ## Mercredi
