@@ -10,6 +10,7 @@
 
 
 ## Lundi
+* Stand up meeting sur le PPP
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
 * Découverte de la méthode Pomodoro
 
