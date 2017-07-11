@@ -10,23 +10,25 @@
 
 
 ## Lundi
-* Stand up meeting sur le PPP
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
 * Découverte de la méthode Pomodoro
 
 
 ## Mardi
+* Stand up meeting sur le PPP
 * Défi de [recherche d'information](https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md)
 * Coding Dojo
 
 
 ## Mercredi
+* Projet CV
+* Responsive
+* Mise en ligne Github pages
 
 
 
 ## Jeudi
-* Suite des projets
-* Revue de code
+* Team building ?
 
 
 ## Exploration
