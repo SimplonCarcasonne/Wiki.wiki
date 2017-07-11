@@ -15,11 +15,12 @@
 
 
 ## Mardi
-* A définir...
+* Défi de [recherche d'information](https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md)
+* Coding Dojo
 
 
 ## Mercredi
-* Défi de [recherche d'information](https://github.com/SimplonTlse02/prairie/blob/master/defi_recherche_web.md)
+
 
 
 ## Jeudi
