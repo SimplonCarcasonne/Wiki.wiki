@@ -28,15 +28,5 @@
 
 
 ## Jeudi
-* Team building ?
-
-
-## Exploration
-### Pastille du numérique 
-* Gérer ses mots de passe
-	* [Gestionnaire de mots de passe](https://fr.wikipedia.org/wiki/Gestionnaire_de_mots_de_passe)
-	* [Comparatif Clubic](http://www.clubic.com/antivirus-securite-informatique/article-806480-1-mots-meilleurs-logiciel-gestion.html)
-	* [KeePassX](https://www.keepassx.org/)
-	* [Dashlane](https://www.dashlane.com/fr/passwordmanager)
-	* [LastPass](https://lastpass.com/)
-	* [1Password](https://1password.com/)
+* Attelier Framework CSS (Semantic, Foundation, Bootstrap)
+* Travail par groupes de trois en mode Pomodoro
