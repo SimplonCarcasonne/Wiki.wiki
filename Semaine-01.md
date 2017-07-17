@@ -1,61 +1,60 @@
-# Objectif :
-
-Se familiariser avec la méthodologie Simplon
-
-Découvrir leur nouveaux environnement de travail #UBUNTU
+# Objectif : 
 
 Apprendre à rechercher des informations #LEARNING BY DÉMERDEZ VOUS
 
-Apprendre à travailler en équipe #PAIR PROGRAMMING
+Apprendre à travailler en équipe #MOB PROGRAMMING
+
+Apprendre à lire la doc #RTFM
+
+## Lundi : 
+
+* HTML & CSS
+* Faite votre propre CV web en HTML ! 
+* Défi intégration. [Demo](https://github.com/SimplonCarcasonne/correction-exercice-03-07-2017)
 
 
-## Jeudi ( Après-midi de rentrée ): 
+## Mardi : 
 
-- Présentation du programme
-- Installation d'Ubuntu
-- Installation Slack
+JS Introduction:
 
-## Vendredi ( Début prairie ): 
+* Les variables, types de données ( string et number ), camelCase, mots du language...
+* Opérateurs, comportement de l'opérateur + quand exécuté sur opérandes string et number
+* Fonctions du language: prompt et alert
+* Fonctions défini par l'utilisateur, définition et utilisation
+* Exercice Calculatrice
+* Structures de controle, If et type bool, While ( attention aux boucles infinies )
+* Exercice: Trouver le Juste prix ( définition prix à trouver, puis itération sur proposition de prix...)
 
-- Chercher l'information google
-- Découverte des ligne de commande: pwd, ls, cd, mkdir, touch, >, >>, head, tail, cat, rm, mv, cp, man
-- Arborescence linux, chemin relatif, absolu
-- Installation editeur Sublime Text 3
-- Git & Github
+## Mercredi : 
 
-   
+JS Suite:
+* Synthese rapide de ce qui a été vu la veille
+* Tableaux
+* Et si on jouez avec les tableaux : [Exercice](https://github.com/SimplonCarcasonne/JS-exercice/tree/master/array)
+* Accès au DOM en Js natif
 
-     Initialiser git:
-        git init
-        
-        Ajouter une connexion:
-        git remote add origin
-        
-        Afficher les différentes connexions:
-        git remote -v
-        
-        Afficher les status:
-        git status
-        
-        Ajouter un nouveaux fichier/dossier:
-        git add
-        
-        Faire un commit:
-        git commit
-        
-        Envoyé vers la connexion distante (branch master):
-        git push origin master
-        
-        Afficher les logs des commits:
-        git log 
-    	   
+Git:
+* Fork
 
+## Jeudi : 
 
-Ressources : 
-[Ohshitgit](http://ohshitgit.com/)
+JQuery:
 
+* Installation node js et npm
+* Charger la librairie Jquery avec npm
+* Accès au DOM avec Jquery
 
+## Vendredi : 
 
-
-
-
+* Introduction aux branches Git et au merge ( sans gestion de conflits )
+* Introduction à l'Agilité
+	* Limites du cycle en V
+	* Rédaction du Manifeste Agile
+	* Méthodes Agiles, présentation de Scrum
+* Défi [intégration par équipe](https://github.com/SimplonCarcasonne/defi-restaurant/blob/master/defi_restaurant.md)
+* Introduction au Scrum Board ( Kanban )
+	* [Wikipédia](https://en.wikipedia.org/wiki/Kanban_(development))
+	* [Kanban board](hhttps://github.com/SimplonCarcasonne/defi-restaurant/blob/master/defi_restaurant.mdttps://en.wikipedia.org/wiki/Kanban_board)
+	* [What is kanban](http://kanbanblog.com/explained/)
+	* [Kanban](https://www.atlassian.com/agile/kanban)
+	* [What is kanban board](https://leankit.com/learn/kanban/kanban-board/)
