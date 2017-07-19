@@ -19,8 +19,9 @@
 
 
 ## Mercredi
-* Installation de [Ungit](https://github.com/FredrikNoren/ungit).
+* Révision des [commandes de base linux](https://doc.ubuntu-fr.org/tutoriel/console_commandes_de_base)
 * Installation de [Liquid Prompt](https://github.com/nojhan/liquidprompt).
+* Installation de [Ungit](https://github.com/FredrikNoren/ungit).
 * Creér son CV avec le framework CSS Bootstrap.
 * Mise en ligne du CV avec github page
 
