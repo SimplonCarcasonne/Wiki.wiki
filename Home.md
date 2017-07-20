@@ -2,6 +2,6 @@
 Carcassonne 2017/2018: 
 
 * [Semaine Ouverture](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-00)
-* [Semaine 01](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-01)
-* [Semaine 02](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-02)
-* [Semaine 03](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-03)
+* [Semaine 01 - Prairie](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-01)
+* [Semaine 02 - Prairie](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-02)
+* [Semaine 03 - Frameworks CSS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-03)
