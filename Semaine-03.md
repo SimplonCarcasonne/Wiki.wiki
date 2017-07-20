@@ -1,10 +1,11 @@
-# Semaine 4
+# Semaine 3
 
 ## Objectifs
 * Se familiariser avec le CSS
 * Découvrir les framework CSS
-* Lecture documentation
-* Etre plus à l'aise avec le langage Javascript
+* Savoir utiliser un tutoriel en parallèle de la doc
+* Découverte d'outils d'aide au développement
+* Utilisation basique de git
 
 ## Lundi
 * Attelier Framework CSS (Semantic, Foundation, Bootstrap)
@@ -32,4 +33,5 @@
 
 
 ## Vendredi
-	
+* Utilisation de git avec les branches, présentation en live programming
+

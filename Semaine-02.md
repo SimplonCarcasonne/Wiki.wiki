@@ -1,4 +1,4 @@
-# Semaine 3 (Prairie)
+# Semaine 2
 
 ## Objectifs
 * Se familiariser avec la méthode Simplon
@@ -7,7 +7,6 @@
 * Apprendre à restituer son travail
 * Apprendre à lire la documentation #RTFM
 * Etre en mesure de qualifier une source d'information
-
 
 ## Lundi
 * Défi [ToDoList](https://github.com/SimplonTlse02/prairie/blob/master/defi_todo_list.md)
@@ -24,7 +23,6 @@
 * Projet CV
 * Responsive
 * Mise en ligne Github pages
-
 
 
 ## Jeudi
