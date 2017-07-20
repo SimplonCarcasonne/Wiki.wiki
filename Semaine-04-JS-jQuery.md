@@ -86,8 +86,8 @@ typeof "1";
 /*
 Dans un nouveau fichier pareil.js
 créer une fonction qui prend deux arguments, et qui
-console.log("le type est le meme") si le type 
-des deux variable est similaires 
+console.log("le type est le meme") si le type
+des deux variable est similaires
 */
 if(parseInt("32", 10) === 32) {}
 if("32" == 32) {}
