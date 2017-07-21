@@ -33,5 +33,8 @@
 
 
 ## Vendredi
-* Utilisation de git avec les branches, présentation en live programming
+* Git commandes de base
+* Git gestion des conflits
+* Créer une calculatrice avec bootstrapw
+
 
