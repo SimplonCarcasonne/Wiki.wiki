@@ -34,7 +34,7 @@
 
 ## Vendredi
 * Git commandes de base
-* Git gestion des conflits
-* Créer une calculatrice avec bootstrapw
+* Finaliser le CV
+* Révision en mode Teaching by Learning
 
 
