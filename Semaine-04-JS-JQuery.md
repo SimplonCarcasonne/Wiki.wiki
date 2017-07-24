@@ -23,7 +23,7 @@
     + debugger
 * Exercices
 	* FizzBuzz
-	* [cli-calculator](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice)
+	* [cli-calculator](https://github.com/SimplonCarcassonne/Exercices-Js/tree/master/calculatrice)
 
 
 ## Mardi
