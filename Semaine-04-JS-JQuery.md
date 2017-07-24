@@ -23,14 +23,14 @@
     + debugger
 * Exercices
 	* FizzBuzz
-	* [cli-calculator](https://github.com/SimplonCarcassonne/Exercices-Js/tree/master/calculatrice)
+	* [cli-calculator](https://github.com/SimplonCarcasonne/Exercices-Js/blob/master/calculatrice/README.md)
 
 
 ## Mardi
 * Suite des exercices
 * Découverte de jQuery
 * Exercice
-	* Exercice [Calculatrice Html+Js](https://github.com/SimplonTlse02/Exercices-Js/tree/master/calculatrice/projetHtml)
+	* Exercice [Calculatrice Html+Js](https://github.com/SimplonCarcasonne/Exercices-Js/blob/master/calculatrice/projetHtml)
 * Remarques
 	* indenter votre code
 	* faire des fonctions indépendantes et réutilisables
