@@ -44,7 +44,7 @@
 ## Jeudi
 * Exercices fonctions et parcours de tableaux
     1. Partez d'un fichier script.js contenant les deux tableaux suivants:
-    '''javascript
+    ```javascript
     var classe1 = [
     { nom: 'Pierre', age: 40, sexe: 'M' },
     { nom: 'Marie', age: 18, sexe: 'F' },
@@ -63,7 +63,7 @@
     { nom: 'Jacques', age: 35, sexe: 'M' },
     { nom: 'Eric', age: 47, sexe: 'M' }
     ];
-    '''
+    ```
 
     2. Ecrivez une fonction nombreHomme( classe ) qui retourne le nombre d'homme puis testez la en ligne de commande ( node script.js )
 
