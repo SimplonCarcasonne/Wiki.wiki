@@ -73,7 +73,7 @@
 
     1.4. Définissez une fonction proportionFemme( classe ) en vous servant de la fonction proportionHomme.
 
-    1.5. Définissez une fonction moyenneAge( classe ) qui renvoie la moyenne d'age de la classe en tenant compte du sexe.
+    1.5. Définissez une fonction moyenneAge( classe ) qui renvoie la moyenne d'age de la classe.
 
     1.6. Modifiez la fonction précédente pour quelle puisse prendre en compte le sexe: moyenneAge( classe, sexe = 'T'). L'argument sexe aura une valeur par défaut 'T' (pour Tous) ainsi si l'argument est omis lors de l'appel de la fonction nous ferons une moyenne d'age sur tous si non sur le sexe précisé. Prévoyé un message d'erreur si la valeur passé à l'argument sexe est différente de T,M,F.
 
