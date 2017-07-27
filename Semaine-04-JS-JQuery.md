@@ -43,7 +43,9 @@
 
 ## Jeudi
 1. Exercices fonctions et parcours de tableaux
-    1.1. Partez d'un fichier script.js contenant les deux tableaux suivants:
+
+    1.1. Partez d'un fichier script.js contenant les deux tableaux suivants
+
     ```javascript
     var classe1 = [
     { nom: 'Pierre', age: 40, sexe: 'M' },
