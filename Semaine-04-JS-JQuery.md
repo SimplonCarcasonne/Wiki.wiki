@@ -42,21 +42,33 @@
 
 
 ## Jeudi
-* jquery, pourquoi ?
-* event loop 101
-    + listener
-* this
-* callback
-    * [introduction](https://github.com/SimplonTlse02/Exercices-Js/blob/master/callbacks/callback.html)
-* Les data attributes
-* Exercice Boutons et Pandas
-    * Cliquer sur un bouton et afficher le type et la tendance correspondants
-    * [Github](https://github.com/SimplonTlse02/Exercices-Js/blob/master/callbacks/panda.html)
-* Exercice Animals switcher
-    * [jq-switcher](https://github.com/SimplonTlse02/jq-switcher
-* Exercice Form Capture
-    * [jq-greetings](https://github.com/SimplonTlse02/jq-greetings)
-* Exercice [Nombre mystère](https://github.com/SimplonTlse02/Exercices-Js/tree/master/nombreMystere)
+* Exercices fonctions et parcours de tableaux
+    1. Partez d'un fichier script.js contenant les deux tableaux suivants:
+    '''javascript
+    var classe1 = [
+    { nom: 'Pierre', age: 40, sexe: 'M' },
+    { nom: 'Marie', age: 18, sexe: 'F' },
+    { nom: 'Louise', age: 16 , sexe: 'F' },
+    { nom: 'Damien', age: 55, sexe: 'M' },
+    { nom: 'Louis', age: 18, sexe: 'M' }
+    ];
+
+    var classe2 = [
+    { nom: 'Elodie', age: 27, sexe: 'F' },
+    { nom: 'Christophe', age: 48, sexe: 'M' },
+    { nom: 'Aurelie', age: 32, sexe: 'F' },
+    { nom: 'Jeanne', age: 15, sexe: 'F' },
+    { nom: 'Martin', age: 77, sexe: 'M' },
+    { nom: 'Eric', age: 18, sexe: 'M' },
+    { nom: 'Jacques', age: 35, sexe: 'M' },
+    { nom: 'Eric', age: 47, sexe: 'M' }
+    ];
+    '''
+
+    2. Ecrivez une fonction nombreHomme( classe ) qui retourne le nombre d'homme puis testez la en ligne de commande ( node script.js )
+
+
+
 
 
 
