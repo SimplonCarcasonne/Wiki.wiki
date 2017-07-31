@@ -82,6 +82,10 @@
 
 ## Vendredi
 * Exercices boucles, talbeaux, fonctions
+* Révision html + javascript
+    * Faire un jeux de dame en html/css en utilisant flexbox ou bootstrap
+    * Faire le même jeux par programmation en javascript/Jquery
+
 
 
 
