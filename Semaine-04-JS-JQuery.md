@@ -1,8 +1,9 @@
 # Semaine 04
 
 ## Objectifs
-* Savoir réaliser un programme "complet" en Js
 * Etre plus à l'aise avec le langage Javascript
+* Boucles
+* Fonctions
 
 
 ***
@@ -79,18 +80,9 @@
 
     1.7. Définissez une fonction plusVieux( classe ) qui renvoie l'objet associé à la personne la plus vielle ( On part du principe que toutes les personnes ont un age différent)
 
-
-
-
-
-
-
-
 ## Vendredi
-* Exercice 4/4 Clicker
-    * [4/4 Clicker](https://github.com/SimplonTlse02/jq-quatrequartclicker)
-* Exercice Color Pairing
-    * [Color Pairing](https://github.com/SimplonTlse02/jq-color-pairing)
+* Exercices boucles, talbeaux, fonctions
+
 
 
 
