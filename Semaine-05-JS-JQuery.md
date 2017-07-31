@@ -1,6 +1,8 @@
-# Semaine 00
+# Semaine 05
 
 ## Objectifs
+* Comprendre la portée des variables et des fonctions
+* Apprendre à manipuler 'this'
 
 
 ***
