@@ -7,3 +7,4 @@ Carcassonne 2017/2018:
 * [Semaine 03 - Frameworks CSS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-03-Frameworks-CSS)
 * [Semaine 04 - JS JQuery](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-04-JS-JQuery)
 * [Semaine 05 - JS JQuery](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-05-JS-JQuery)
+* [Semaine 06 - JS Mysql](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-06-JS-Mysql)
