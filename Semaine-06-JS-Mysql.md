@@ -25,10 +25,10 @@
     * Attributs: curIdEleve ( un incrément qui servira pour définir l'id unique de l'élève), eleves ( le tableau qui contiendra les élèves)
     * Avec un constructeur sans parametres, qui initialise les attributs curIdEleve à 1 et eleves à tableau vide []
     * Une methode addEleve( prenom, nom, sexe, age ) qui ajoute un élève  (l'id de l'élève sera défini à partir de l'attribut curIdEleve) et incrémente curIdEleve.
-    * Une methode removeEleve( idEleve ) qui supprime l'élève à partir de l'id passé en parametre
     * Une methode compteEleve( sexe ) qui compte le nombre d'eleve en fonction du sexe ( A pour tous, M pour hommes et F pour Femme)
     * Une methode afficheEleves qui affiche tous les élèves ( en utilisant la méhode affiche de chaque éleve)
     * Une méthode afficheStatClasse qui affiche le nombre total de la classe, le nombre de femme, le nombre d'homme, la moyenne d'age
+
 
 ## Mardi
 
