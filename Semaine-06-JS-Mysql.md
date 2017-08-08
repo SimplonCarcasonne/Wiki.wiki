@@ -28,6 +28,7 @@
     * Une methode compteEleve( sexe ) qui compte le nombre d'eleve en fonction du sexe ( A pour tous, M pour hommes et F pour Femme)
     * Une methode afficheEleves qui affiche tous les élèves ( en utilisant la méhode affiche de chaque éleve)
     * Une méthode afficheStatClasse qui affiche le nombre total de la classe, le nombre de femme, le nombre d'homme, la moyenne d'age
+    * Ajouter une méthode ageMax() qui retourne l'age le plus vieux et utilisez cette nouvelle méthode pour afficher l'age le plus vieux dans afficheStatClasse.
 
 
 
