@@ -30,7 +30,35 @@
     * Une méthode afficheStatClasse qui affiche le nombre total de la classe, le nombre de femme, le nombre d'homme, la moyenne d'age
 
 
+
 ## Mardi
+* Entrainement/Learning by teaching
+  * Exercez vous sur les sujets javascript que l'on a vu ensemble
+  * Inventez ou trouvez de petits exercices
+
+* Exemples d'exercices JS:
+  * Fonction bonjour( prenom, nom)
+    * Faire une fonction que vous appelerez bonjour
+    * Qui prend en paramètre le prénom et le nom
+    * Qui affiche une alert() avec comme texte par exemple: "Bonjour Prénom Nom comment allez vous?"
+
+  * Fonction compteToNombre( nombre )
+    * Faire une fonction qui s'appelle compteToNombre
+    * qui prends en parametre nombre
+    * qui va compter de 1 à nombre et l'afficher dans la console ( utiliser une boucle for)
+    * faire la mème chose en définissant une valeur par défaut à nombre et tester
+
+  * Fonction operation( param1, param2 )
+    * Avant la fonction operation faite deux fonctions une addition qui retourne le résultat de l'addition et l'autre multiplication qui retourne le résultat de la multiplication ( return )
+    * Faite la fonction operation qui va demander à l'utilisateur de saisir deux valeurs ( prompt ) puis se servir des deux fonctions précédente pour afficher l'addition et la multiplication dans une alert.
+    * Rajouter la division mais pour la division n'appelez la fonction que si le param2 est supérieur à 0 ( car on ne peut pas diviser par 0), mettez un message explicatif
+
+  * Objet peroquet
+    * Faire un objet peroquet avec un constructeur sans arguments
+    * Dans l'objet définissez un attribut memoire que vous initialisez à chaine vide ( "") qui constituera la mémoire du péroquet
+    * Dans l'objet définissez aussi une methode ecoute( phrase ) qui constituera le comportement d'écoute du peroquet, dans cette methode vous lancerez un prompt pour sauvegarderez la phrase dans la memoire.
+    * Dans l'objet définissez enfin une methode repete() qui répetera 3 fois ce qu'il a en mémoire et l'affichera dans la console.
+
 
 
 ## Mercredi
