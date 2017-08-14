@@ -66,7 +66,23 @@
 * Atelier Base de données
 
 ## Jeudi
+* Présentation du tire pro
 * Atelier Base de données
 
 ## Vendredi
+* Restitution sur ce qui a été appris sur les base de données
+* Introduction au Modèle Conceptuel de données ( MCD)
+  * Présentation de la méthode Merise
+  * Le MCD ou Modèle Entité Association
+    * Entité, définir l'entité avec ses attributs
+    * Relation (  ou Association ), penser à mettre un verbe unique
+    * Cardinalités, les plus courantes: 0,1 ou 1,1 ou 0,n ou 1,n
+    * Savoir lire une cardinalité
+    * Attention aux références circulaires
+  * Exercices MCD seuls puis en groupe avec restitution au tableau
+    * Amazon ( Client, Commande, Article )
+    * Cinema ( Film, Client, Séance, Salle )
+    * Lycée ( Eleve, Professeur, Cours, Matière, Salle )
+    * Hopital ( Chirurgien, Patient, Salle, Opération )
+
 
