@@ -38,6 +38,11 @@ VACANCES ( Gites, Hotels, Campings )
     * Trouvez des noms de clients HTTP et de serveurs HTTP
     * Que signifie un serveur LAMP
     * Qu'est ce que PHP
+  * Préparation espaces de travail pour vos sites PHP
+    * Installation LAMP ( déja fait )
+    * [Suivre le tuto de mise en place sur Ubuntu](https://doc.ubuntu-fr.org/tutoriel/lamp_repertoires_de_travail)
+    * Redémarer votre serveur apache: sudo service apache2 restart
+    * Ouvrez un navigateur et saisissez l'adresse de votre serveur local: 127.0.0.1
 
 
 
