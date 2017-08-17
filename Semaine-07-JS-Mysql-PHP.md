@@ -48,8 +48,14 @@ VACANCES ( Gites, Hotels, Campings )
     * Ajoutez un fichier index.php
     * Ecrivez une page html basique à l'intérieur
     * Dans le body
-      * Mettez une ligne:  <p>Ceci est une ligne écrite en HTML</p>
-      * Ajouter une ligne à la suite: <p><?php echo "Ceci est une ligne PHP"; ?><p>
+      * Mettez une ligne:
+      ```
+        <p>Ceci est une ligne écrite en HTML</p>
+      ```
+      * Ajouter une ligne à la suite:
+      ```
+        <p><?php echo "Ceci est une ligne PHP"; ?><p>
+      ```
     * Visualisez le résultat dans votre navigateur sur 127.0.0.1/private/mon-premier-site-php
 
 
