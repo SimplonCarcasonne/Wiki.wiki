@@ -26,7 +26,7 @@ VACANCES ( Gites, Hotels, Campings )
 
 ## Jeudi
 * Annonces Immobilières JS
-  * Revu de l'exercice en live programming
+  * Revu de l'exercice en live programming: [annonce-immo repository](https://github.com/SimplonCarcasonne/annonce-immo)
   * Refactoring en approche plus orientée objet
 
 * Découverte du développement Backend
@@ -43,6 +43,14 @@ VACANCES ( Gites, Hotels, Campings )
     * [Suivre le tuto de mise en place sur Ubuntu](https://doc.ubuntu-fr.org/tutoriel/lamp_repertoires_de_travail)
     * Redémarer votre serveur apache: sudo service apache2 restart
     * Ouvrez un navigateur et saisissez l'adresse de votre serveur local: 127.0.0.1
+  * Votre première page php
+    * Créez un repertoire mon-premier-site-php sur /media/www-dev/private/
+    * Ajoutez un fichier index.php
+    * Ecrivez une page html basique à l'intérieur
+    * Dans le body
+      * Mettez une ligne:  <p>Ceci est une ligne écrite en HTML</p>
+      * Ajouter une ligne à la suite: <p><?php echo "Ceci est une ligne PHP"; ?><p>
+    * Visualisez le résultat dans votre navigateur sur 127.0.0.1/private/mon-premier-site-php
 
 
 
