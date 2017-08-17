@@ -1,12 +1,6 @@
 # Semaine 07
 
 ## Objectifs
-* Conception et réalisation d'une BDD: MCD -> MLD -> MPD
-* Notions de clef primaire et clef étrangère
-* Table d'Association ou Table NN
-* Intégrité référentielle
-* SELECT avec jointures
-
 
 ***
 
@@ -26,11 +20,25 @@ VACANCES ( Gites, Hotels, Campings )
 ## Mardi
 * Ferié
 
-
 ## Mercredi
+* Suite Exercice Annonce immobilières JS
 
 
 ## Jeudi
+* Annonces Immobilières JS
+  * Revu de l'exercice en live programming
+  * Refactoring en approche plus orientée objet
+
+* Découverte du développement Backend
+  * Cherchez les concepts backend suivant:
+    * Client-Serveur
+    * Développement, techno Backend vs Frontend
+    * HTTP
+    * Requete et réponses HTTP
+    * Trouvez des noms de clients HTTP et de serveurs HTTP
+    * Que signifie un serveur LAMP
+    * Qu'est ce que PHP
+
 
 
 ## Vendredi
