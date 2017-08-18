@@ -60,9 +60,9 @@ VACANCES ( Gites, Hotels, Campings )
 
 
 ## Vendredi ( Objectifs => Découverte php)
-* Paramétrage de php => Objectifs voir où se trouvent les paramètres et savoir les modifier
-  * Activer le display_errors pour afficher les erreurs
-* Découverte pratique PHP
+  * Paramétrage de php => Objectifs voir où se trouvent les paramètres et savoir les modifier
+    * Activer le display_errors pour afficher les erreurs
+  * Découverte pratique PHP
   1. Passage de parametre dans l'URL => Objectif: transmettre des valeurs à PHP
     * Trouver comment passer des valeurs au serveur depuis le client dans l'URL
       * mon-premier-site/hello.php?nom=de soos&prenom=Pierre
