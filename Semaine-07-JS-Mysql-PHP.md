@@ -71,5 +71,15 @@ VACANCES ( Gites, Hotels, Campings )
     * Si age >= 18 && age < 65 : Pierre est majeur
     * Si age >= 65 && < 140 : Pierre est retraité
     * Sinon : Erreur, Pierre a un age non valide ( affichez l'age )
+  4. Ajouter une vérification à l'exercice 3
+    * prévoyez un test de la variable age avec la fonction is_numeric( age )
+  5. Calculatrice
+    * Créez un fichier calculatrice.php
+    * vous devez pouvoir passer les parametres suivants :
+      typeOperation, operande1 et operande2
+    * Dans votre script php, en fonction de typeOperation (m pour multiplier, a pour additioner, s pour soustraire, d pour division) renvoyez le résultat adéquat avec un message d'erreur si le typeOperation n'est pas reconnu. Utiliser dans un premier temps la structure de controle if de php.
+  6. Refactoring de la Calculatrice avec la structure de controle switch case
+    * Faite une recherche de comment on utilise la structure switch case en PHP
+    * Remplacez votre structure if par la structure switch case
 
 
