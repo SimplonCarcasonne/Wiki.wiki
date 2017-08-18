@@ -60,7 +60,9 @@ VACANCES ( Gites, Hotels, Campings )
 
 
 ## Vendredi ( Objectifs => Découverte php)
-  * Découverte pratique PHP
+* Paramétrage de php => Objectifs voir où se trouvent les paramètres et savoir les modifier
+  * Activer le display_errors pour afficher les erreurs
+* Découverte pratique PHP
   1. Passage de parametre dans l'URL => Objectif: transmettre des valeurs à PHP
     * Trouver comment passer des valeurs au serveur depuis le client dans l'URL
       * mon-premier-site/hello.php?nom=de soos&prenom=Pierre
@@ -81,5 +83,14 @@ VACANCES ( Gites, Hotels, Campings )
   6. Refactoring de la Calculatrice avec la structure de controle switch case
     * Faite une recherche de comment on utilise la structure switch case en PHP
     * Remplacez votre structure if par la structure switch case
+  7. Présentation des tableaux
+    * Tableau standard et parcours avec la boucle for
+    * Tableau associatifs et parcours avec la boucle foreach
+  8. Définir une fonction en PHP ( pareil qu'en Javascript )
+    * Faire un refactoring de votre calculatrice en créant des fonctions:
+      * addition($val1, $val2)
+      * multiplication($val1, $val2)
+      * etc...
+    * Utilisez ces fonctions
 
 
