@@ -66,7 +66,7 @@ VACANCES ( Gites, Hotels, Campings )
       * mon-premier-site/hello.php?nom=de soos&prenom=Pierre
     * Trouver comment récupérer ce paramètre coté serveur dans votre script PHP
   2. Creez une page addition.php qui renvoi le résultat d'addition de 2 parametres d'URL. ex: addtion.php?operande1=10&operande2=20 => Objectif faire une opération en php
-  3. Créez une page tranche-age.php?nom=Pierre&age=41 qui affiche => Objectif: utilisation de la condition if, elseif, else en php
+  3. Créez une page tranche-age.php?nom=Pierre&age=41 qui affiche :
     * Si age > 0 && age < 18 : Pierre est mineur
     * Si age >= 18 && age < 65 : Pierre est majeur
     * Si age >= 65 && < 140 : Pierre est retraité
