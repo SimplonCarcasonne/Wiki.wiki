@@ -61,15 +61,15 @@ VACANCES ( Gites, Hotels, Campings )
 
 ## Vendredi ( Objectifs => Découverte php)
   * Découverte pratique PHP
-    1. Passage de parametre dans l'URL => Objectif: transmettre des valeurs à PHP
-      * Trouver comment passer des valeurs au serveur depuis le client dans l'URL
-        * mon-premier-site/hello.php?nom=de soos&prenom=Pierre
-      * Trouver comment récupérer ce paramètre coté serveur dans votre script PHP
-    2. Creez une page addition.php qui renvoi le résultat d'addition de 2 parametres d'URL. ex: addtion.php?operande1=10&operande2=20 => Objectif faire une opération en php
-    3. Créez une page tranche-age.php?nom=Pierre&age=41 qui affiche => Objectif: utilisation de la condition if, elseif, else en php
-      * Si age > 0 && age < 18 : Pierre est mineur
-      * Si age >= 18 && age < 65 : Pierre est majeur
-      * Si age >= 65 && < 140 : Pierre est retraité
-      * Sinon : Erreur, Pierre a un age non valide ( affichez l'age )
+  1. Passage de parametre dans l'URL => Objectif: transmettre des valeurs à PHP
+    * Trouver comment passer des valeurs au serveur depuis le client dans l'URL
+      * mon-premier-site/hello.php?nom=de soos&prenom=Pierre
+    * Trouver comment récupérer ce paramètre coté serveur dans votre script PHP
+  2. Creez une page addition.php qui renvoi le résultat d'addition de 2 parametres d'URL. ex: addtion.php?operande1=10&operande2=20 => Objectif faire une opération en php
+  3. Créez une page tranche-age.php?nom=Pierre&age=41 qui affiche => Objectif: utilisation de la condition if, elseif, else en php
+    * Si age > 0 && age < 18 : Pierre est mineur
+    * Si age >= 18 && age < 65 : Pierre est majeur
+    * Si age >= 65 && < 140 : Pierre est retraité
+    * Sinon : Erreur, Pierre a un age non valide ( affichez l'age )
 
 
