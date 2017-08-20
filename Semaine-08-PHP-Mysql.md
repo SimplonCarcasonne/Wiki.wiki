@@ -12,7 +12,7 @@
 
 ***
 
-## Lundi
+## Lundi ( Objectif: concevoir, créer et requeter une BDD)
 * Stand up meeting
 * Concevoir une base de données
   * Faire un MCD minimaliste d'un système de petites annonces avec les Entités: Rubrique(id_rubrique, titre), Annonce(id_annonce, titre, prix, description) , Utilisateur(id_utilisateur, prenom, nom)
@@ -25,7 +25,7 @@
   * Introduction aux équi jointures pour requêter plusieurs tables
   * Révision des clauses WHERE pour filtrer et ORDER BY pour trier
 
-## Mardi
+## Mardi ( Objectif: réaliser un site PHP qui permet d'afficher chaque table)
 * Stand up meeting
 * Requeter et affichager les données depuis PHP grace à la librairie PDO
   * Créez un repertoire de travail ( site ): annonces-immo
@@ -39,7 +39,7 @@
   * En fonction du menu sélectionné afficher la table correspondante en utilisant la structure et les classes bootstrap pour le formatage
 
 
-## Mercredi
+## Mercredi ( Objectif: Inséfer des des données à l'aide des formulaire en PHP)
 * Stand up meeting
 * Restitution sur le travail réalisé, pb rencontrés...
 * Introduction aux formulaires
