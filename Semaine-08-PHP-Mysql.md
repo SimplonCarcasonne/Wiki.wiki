@@ -14,6 +14,12 @@
 
 ## Lundi ( Objectif: concevoir, créer et requeter une BDD)
 * Stand up meeting
+* Creation d'un formulaire (POST):
+  - Creer un formulaire avec la méthod POST qui envoie les informations vers la page "hello.php",
+  - Inclure un input avec le name "age", de type number,
+  - Inclure un input avec le name "prenom", de type text,
+  - Inclure un input avec le name "nom", de type text,
+  - La page "hello.php" affichera le message suivant : "Bonjour (nom) (prenom), tu as (age) ans
 * Concevoir une base de données
   * Faire un MCD minimaliste d'un système de petites annonces avec les Entités: Rubrique(id_rubrique, titre), Annonce(id_annonce, titre, prix, description) , Utilisateur(id_utilisateur, prenom, nom)
   * En déduire le MPD c'est à dire le shéma des tables avec les clefs primaires et secondaires ( On souligne les clefs primaires et on met un # devant les clefs secondaires)
