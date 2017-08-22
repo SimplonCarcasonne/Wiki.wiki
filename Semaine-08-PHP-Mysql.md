@@ -54,10 +54,26 @@
     * Vous pouvez testez l'utilité du layout en le modifiant ( ex: modification de structure ou de css) et vous verrez que toutes les pages prendront en compte votre modification à un seul endroit...
 
 
-## Mercredi ( Objectif: Inséfer des des données à l'aide des formulaire en PHP)
+## Mercredi ( Objectif: Utilisation des formulaires pour la recherche et l'insertion)
 * Stand up meeting
 * Restitution sur le travail réalisé, pb rencontrés...
-* Introduction aux formulaires
+* Les Formulaires
+  1. Préparation de votre espace de travail
+    * Créez un répertoire de site que vous appelerez test-formulaire
+    * Créez la page index.php qui servira de menu basique pour vous rediriger vers chaque cas pratique.
+    * Pour chaque cas pratique vous ajouterez une page php correspondant à l'exercice et vous ajouterez dans index.php un hyperlien pour rediriger vers cette page.
+  2. Formulaire basique formulaire1.php
+    * Vous créez la page formulaire1.php et le lien <a href="formulaire1.php">Formulaire basique</a> dans index.php
+    * Dans formulaire1.php ajoutez un formulaire basique <form> avec juste un input de type text pour la saisie et un input de type submit pour le bouton de validation. Testez le formulaire et observez ce qu'il se passe ( dans la barre d'adresse du navigateur) quand vous saisissez une valeur puis validez en cliquant sur le bouton.
+    * En fait le comportement par défaut d'un formulaire (si vous ne précisez rien dans ses attributs action et method) est qu'au moment où vous cliquez sur le bouton submit il va revenir sur la page emmetrice du formulaire ( formulaire1.php ) en lui passant les parametres/valeurs des inputs du formulaire.
+    * Traitez les trois cas possible courrants lors de l'affichage d'un formulaire en affichant un message qui précise l'état dans lequel on est:
+      * Affichage du formulaire
+      * Soumission d'un formulaire avec des valeurs non reseignées ou non valide
+      * Soumission d'un formulaire avec des valeurs valide ( afficher ces valeurs )
+  3. Deux problèmes de sécurité:
+    * Essayez d'immaginer un ou même les deux problèmes de sécurité que l'on peut rencontrer en l'état actuel du formulaire. Indice pour le premier pb immaginez que l'utilisateurs saisisse son mot de passe... Indice pour le deuxième pb immaginez qu'un utilisateur malveillant saisisse autre chose que du simple texte dans votre input, par exemple du html, pire du javascript...
+
+
 
 ## Jeudi
 
