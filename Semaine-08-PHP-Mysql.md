@@ -70,7 +70,7 @@
   * Créez la page index.php qui servira de menu basique pour vous rediriger vers chaque cas pratique.
   * Pour chaque cas pratique vous ajouterez une page php correspondant à l'exercice et vous ajouterez dans index.php un hyperlien pour rediriger vers cette page.
 2. Formulaire basique formulaire1.php
-  * Vous créez la page formulaire1.php et le lien <a href="formulaire1.php">Formulaire basique</a> dans index.php
+  * Vous créez la page formulaire1.php et le lien dans vers cette page dans index.php
   * Dans formulaire1.php ajoutez un formulaire basique <form> avec juste un input de type text pour la saisie et un input de type submit pour le bouton de validation. Testez le formulaire et observez ce qu'il se passe ( dans la barre d'adresse du navigateur) quand vous saisissez une valeur puis validez en cliquant sur le bouton.
   * En fait le comportement par défaut d'un formulaire (si vous ne précisez rien dans ses attributs action et method) est qu'au moment où vous cliquez sur le bouton submit il va revenir sur la page emmetrice du formulaire ( formulaire1.php ) en lui passant les parametres/valeurs des inputs du formulaire.
   * Traitez les trois cas possible courrants lors de l'affichage d'un formulaire en affichant un message qui précise l'état dans lequel on est:
@@ -79,6 +79,13 @@
     * Soumission d'un formulaire avec des valeurs valide ( afficher ces valeurs )
 3. Deux problèmes de sécurité:
   * Essayez d'immaginer un ou même les deux problèmes de sécurité que l'on peut rencontrer en l'état actuel du formulaire. Indice pour le premier pb immaginez que l'utilisateurs saisisse son mot de passe... Indice pour le deuxième pb immaginez qu'un utilisateur malveillant saisisse autre chose que du simple texte dans votre input, par exemple du html, pire du javascript...
+    * Voir le cas pratique d'un mot de passe
+    * Voir le cas pratique d'injection
+      * Injection Javascript: Autrement appelée Faille XSS
+      * Injection SQL
+  * Bonnes pratiques pour palier au pb de sécurité:
+    * htmlspecialchars: Pour échapper le code HTML, il suffit d'utiliser la fonction htmlspecialcharsqui va transformer les chevrons des balises HTML<>en&lt;et&gt;respectivement. Cela provoquera l'affichage de la balise plutôt que son exécution.
+    * sprintf: Lorsque vous avez a créer une chaine de caractère qui utilise des variables pour constituer une requête SQL, utiliser systématiquement cette fonction plutot que les opérateurs de concaténation.
 
 
 ## Vendredi
