@@ -53,8 +53,14 @@
     * Dans chaque page ou vous avez fait l'include du layout.php vous n'avez plus qu'à remplir au préalable les variables utilisées dans layout.php: $nav, $header, $section ...
     * Vous pouvez testez l'utilité du layout en le modifiant ( ex: modification de structure ou de css) et vous verrez que toutes les pages prendront en compte votre modification à un seul endroit...
 
+## Mercredi ( Objectif => PHP: Utilisation de Layout, SQL: Requete avec jointures)
+* Faire une page layout.php et y mettre toute la structure de la page commune à toutes les pages du site.
+* Utilisez ce layout dans toute vos pages ( include )
+* Autre possibilité utiliser le layout dans l'index.php et passer la page à afficher en parametre de l'URL
+* Point sur Requete SQL avec jointures
 
-## Mercredi ( Objectif: Utilisation des formulaires pour la recherche et l'insertion)
+
+## Jeudi ( Objectif: Utilisation des formulaires pour la recherche et l'insertion)
 * Stand up meeting
 * Restitution sur le travail réalisé, pb rencontrés...
 
@@ -74,9 +80,6 @@
 3. Deux problèmes de sécurité:
   * Essayez d'immaginer un ou même les deux problèmes de sécurité que l'on peut rencontrer en l'état actuel du formulaire. Indice pour le premier pb immaginez que l'utilisateurs saisisse son mot de passe... Indice pour le deuxième pb immaginez qu'un utilisateur malveillant saisisse autre chose que du simple texte dans votre input, par exemple du html, pire du javascript...
 
-
-
-## Jeudi
 
 ## Vendredi
 
