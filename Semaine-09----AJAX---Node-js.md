@@ -12,7 +12,7 @@
 
 ## Lundi 
 
-## Mardi ( Objectif: La notion d'asynchrone, le JSON )
+## Mardi ( Objectif: La notion d'asynchrone, le JSON, AJAX )
 
 * Stand up meeting
 
