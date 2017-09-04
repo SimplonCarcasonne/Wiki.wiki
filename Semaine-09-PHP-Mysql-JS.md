@@ -60,5 +60,24 @@
 ## Jeudi
 
 
-## Vendredi
+## Vendredi (Objectif découvert des API, AJAX)
+
+* Programme de placement aléatoire: 
+
+    - Récupérer les différentes informations en format JSON depuis cette google sheets : 
+     [ici !](https://docs.google.com/spreadsheets/d/1-oYlvGP573O4ml4AzgapLhK_KoEqlfDIzvSnWz48_nQ/edit#gid=0) 
+    - Créer une table ressemblant à la table de la salle de formation et les deux petites tables annexes. 
+    (HTML/CSS)
+    - Créer un programme qui permet de placer aléatoirement les noms/prénoms récupéré depuis la google 
+    sheets, autour de la table principal et la deux personne pour la secondaire.
+
+* Annuaire Marvel :
+
+  - Inscription sur [API Marvel](https://developer.marvel.com/)
+  - Avec les différents heros Marvel récupéré grace à l'API créer un annuaire de A à Z.
+  - Paginations tout les 5 héros!
+  
+  [Wireframe](https://drive.google.com/drive/u/0/folders/0AOlg9GeUbxSmUk9PVA)
+
+
 
