@@ -27,6 +27,7 @@
 6. Utiliser la fonction [password_hash](http://php.net/manual/fr/function.password-hash.php) pour crypter votre mot de passe puis lancer votre formulaire pour voir le résultat du cryptage.
 7. Ajouter à votre formulaire le traitement d'insertion de l'utilisateur
 8. Ajouter une vérification avant l'insertion pour interdire l'insertion d'un utilisateur si l'email ou le pseudo existent déja en base.
+9. Nous avons posé précédament des contraintes de validation du formulaire coté serveur ( PHP ) le fait de ne pas avoir posé de contraintes coté client nous a permis de les valider, vous allez maitnenant poser des contraintes de validation coté client ce qui permettra au client d'avoir une notification d'erreur plus rapide mais surtout d'éconnomiser des ressources coté serveur. La validation coté client se fait historiquement en JS mais avec les nouvelles normes nous pouvons maintenant faire la plupart des validations directement et très simplement en HTML ce qui est préférable quand on peut. [Voici de la doc](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire)
 
 ## Mardi ( Objectif: La notion d'asynchrone, le JSON, AJAX )
 
