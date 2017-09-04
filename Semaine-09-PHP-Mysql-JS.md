@@ -1,8 +1,8 @@
 # Semaine 09
 
 ## Objectifs
-Validation formulaire coté client et coté serveur
-Gérer une connexion et une session
+* Validation formulaire coté client et coté serveur
+* Gérer une connexion et une session
 
 ***
 
