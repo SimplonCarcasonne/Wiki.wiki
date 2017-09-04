@@ -16,8 +16,8 @@
 2. Prévoir une double saisie du mot de passe ( Permet d'avoir plus d'assurance que l'utilisateur a bien saisi le mot de passe qu'il souhaite )
 3. Mettre en place le test si le formulaire est soumis que les deux mots de passes soient saisis et identiques et de taille minimale de 8 caractère si non renvoyez le formulaire avec un message adequat.
 4. Si le formulaire est soumis avec tous les champs renseignés correctement afficher les valeurs en faisant un var_dump de la superglobale $_POST pour tester.
-5. [Lire un peu de doc sur le cryptage de mot de passe]('http://php.net/manual/fr/faq.passwords.php')
-6. Utiliser la fonction [password_hash]('http://php.net/manual/fr/function.password-hash.php') pour crypter votre mot de passe puis lancer votre formulaire pour voir le résultat du cryptage.
+5. [Lire un peu de doc sur le cryptage de mot de passe](http://php.net/manual/fr/faq.passwords.php)
+6. Utiliser la fonction [password_hash](http://php.net/manual/fr/function.password-hash.php) pour crypter votre mot de passe puis lancer votre formulaire pour voir le résultat du cryptage.
 7. Ajouter à votre formulaire le traitement d'insertion de l'utilisateur
 8. Ajouter une vérification avant l'insertion pour interdire l'insertion d'un utilisateur si l'email ou le pseudo existent déja en base.
 
