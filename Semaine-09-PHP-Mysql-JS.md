@@ -29,6 +29,8 @@
 8. Ajouter une vérification avant l'insertion pour interdire l'insertion d'un utilisateur si l'email ou le pseudo existent déja en base.
 9. Nous avons posé précédament des contraintes de validation du formulaire coté serveur ( PHP ) le fait de ne pas avoir posé de contraintes coté client nous a permis de les valider, vous allez maitnenant poser des contraintes de validation coté client ce qui permettra au client d'avoir une notification d'erreur plus rapide mais surtout d'éconnomiser des ressources coté serveur. La validation coté client se fait historiquement en JS mais avec les nouvelles normes nous pouvons maintenant faire la plupart des validations directement et très simplement en HTML ce qui est préférable quand on peut. [Voici de la doc](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire)
 
+* La correction sur github (à terminer) est ici: [test-formulaire](https://github.com/SimplonCarcasonne/test-formulaire)
+
 ## Mardi ( Objectif: La notion d'asynchrone, le JSON, AJAX )
 
 * Stand up meeting
@@ -62,13 +64,13 @@
 
 ## Vendredi (Objectif découvert des API, AJAX)
 
-* Programme de placement aléatoire: 
+* Programme de placement aléatoire:
 
-    - Récupérer les différentes informations en format JSON depuis cette google sheets : 
-     [ici !](https://docs.google.com/spreadsheets/d/1-oYlvGP573O4ml4AzgapLhK_KoEqlfDIzvSnWz48_nQ/edit#gid=0) 
-    - Créer une table ressemblant à la table de la salle de formation et les deux petites tables annexes. 
+    - Récupérer les différentes informations en format JSON depuis cette google sheets :
+     [ici !](https://docs.google.com/spreadsheets/d/1-oYlvGP573O4ml4AzgapLhK_KoEqlfDIzvSnWz48_nQ/edit#gid=0)
+    - Créer une table ressemblant à la table de la salle de formation et les deux petites tables annexes.
     (HTML/CSS)
-    - Créer un programme qui permet de placer aléatoirement les noms/prénoms récupéré depuis la google 
+    - Créer un programme qui permet de placer aléatoirement les noms/prénoms récupéré depuis la google
     sheets, autour de la table principal et la deux personne pour la secondaire.
 
 * Annuaire Marvel :
@@ -76,7 +78,7 @@
   - Inscription sur [API Marvel](https://developer.marvel.com/)
   - Avec les différents heros Marvel récupéré grace à l'API créer un annuaire de A à Z.
   - Paginations tout les 5 héros!
-  
+
   [Wireframe](https://drive.google.com/drive/u/0/folders/0AOlg9GeUbxSmUk9PVA)
 
 
