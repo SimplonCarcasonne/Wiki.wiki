@@ -25,7 +25,7 @@
 4. Si le formulaire est soumis avec tous les champs renseignés correctement afficher les valeurs en faisant un var_dump de la superglobale $_POST pour tester.
 5. [Lire un peu de doc sur le cryptage de mot de passe](http://php.net/manual/fr/faq.passwords.php)
 6. Utiliser la fonction [password_hash](http://php.net/manual/fr/function.password-hash.php) pour crypter votre mot de passe puis lancer votre formulaire pour voir le résultat du cryptage.
-7. Ajouter à votre formulaire le traitement d'insertion de l'utilisateur
+7. Ajouter à votre formulaire le traitement d'insertion de l'utilisateur. Pensez à bien encoder les valeurs récupérées des superglobales pour la sécurité afin d'éviter toute injection de code malveillante. Utiliser pour cela la fonction htmlspecialchars.[Lire cette bonne explication](http://christianelagace.com/php/htmlspecialchars-ou-htmlentities-pour-se-proteger-contre-certaines-attaques-xss/)
 8. Ajouter une vérification avant l'insertion pour interdire l'insertion d'un utilisateur si l'email ou le pseudo existent déja en base.
 9. Nous avons posé précédemment des contraintes de validation du formulaire coté serveur ( PHP ) le fait de ne pas avoir posé de contraintes coté client nous a permis de les valider, vous allez maintenant poser des contraintes de validation coté client ce qui permettra au client d'avoir une notification d'erreur plus rapide mais surtout d'éconnomiser des ressources coté serveur. La validation coté client se fait historiquement en JS mais avec les nouvelles normes nous pouvons maintenant faire la plupart des validations directement et très simplement en HTML ce qui est préférable quand on peut. [Voici de la doc](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire)
 
