@@ -69,6 +69,26 @@
     * Faire une page php qui lance une session et qui ajoute la variable de session nombre de passage: nb_passage.
     * Cette variable sera incrémentée à chaque passage et affichée
     * Testez avec des F5
+    * Allez vérifier où se trouve le fichier généré par votre session et son contenu.
+  * Exercice 2:
+    * Clonez dans votre répertoire web le repository [test-formulaire](https://github.com/SimplonCarcasonne/test-formulaire)
+    * Vous avez vu que lorsqu'on insere avec succès un utilisateur on redirige vers la page ( avec header('Location: ajout_utilisateur.php')) pour revenir à un formulaire vierge mais du coup on perd aussi le message comme quoi l'utilisateur a bien été inséré. Vous allez palier à ce problème en utilisant la session. Pour cela vous allez créer une variable de session flash_message qui permettra de transmettre d'une page à l'autre un eventuel message à afficher une seule fois. Procedez comme suit:
+    * Ajoutez l'activation de la session sur la page ajout_utilisateur.php
+    * Si $_SESSION["flash_message"] n'exite pas définissez là
+    * Si elle existe et qu'elle contient un message afficher le message puis affectez lui une chaine vide
+    * A l'endroit ou nous avions défini un message de succès d'insertion utilisateur settez cette variable de session avec le message en question.
+    * Testez...
+  * Exercice 3: Mise en place d'une connexion utilisateur
+    * Faite une page connexion.php avec un formulaire de connexion avec un champ pseudo un champ mot de passe et un bouton Connexion.
+    * Récupérez l'utilisateur correspondant au pseudo dans la base de données
+    * Vérifiez que le mot de passe correspond bien
+    * Si erreur affichez le message correspondant: Utilisateur innexistant si le pseudo n'existe pas ou mot de passe invalide si l'utilisateur existe mais que le mot de passe n'est pas correct.
+    * Si le mot de passe est valide:
+      * Démarez une session
+      * Définissez les variables de session suivantes: uti_oid, uti_pseudo
+      * Affichez un message de Bievenue: "Bonjour <uti_pseudo> vous êtes bien connecté. Pour accéder au menu <a href='index.php'>cliquez ici</a>"
+    * Faites en sorte dans toutes les pages que si l'utilisateur n'est pas connecté ( variable de sessioin uti_oid et uti_pseudo non défini) on soit redirigé vers le formulaire de connexion. Si l'utilisateur est connecté affichez son Prénom en haut à droite avec un bouton déconnexion qui renvoi vers une page déconnexion.php
+    * Faites une page déconnexion.php qui détruit les variables de sessions et redirige vers la page de connexion...
 
 
 
