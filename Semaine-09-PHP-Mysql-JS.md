@@ -86,7 +86,7 @@
     * Si le mot de passe est valide:
       * Démarez une session
       * Définissez les variables de session suivantes: uti_oid, uti_pseudo
-      * Affichez un message de Bievenue: "Bonjour <uti_pseudo> vous êtes bien connecté. Pour accéder au menu <a href='index.php'>cliquez ici</a>"
+      * Affichez un message de Bievenue: "Bonjour <uti_pseudo> vous êtes bien connecté. Pour accéder au menu a href='index.php'>cliquez ici /a"
     * Faites en sorte dans toutes les pages que si l'utilisateur n'est pas connecté ( variable de sessioin uti_oid et uti_pseudo non défini) on soit redirigé vers le formulaire de connexion. Si l'utilisateur est connecté affichez son Prénom en haut à droite avec un bouton déconnexion qui renvoi vers une page déconnexion.php
     * Faites une page déconnexion.php qui détruit les variables de sessions et redirige vers la page de connexion...
 
