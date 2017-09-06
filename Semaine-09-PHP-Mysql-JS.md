@@ -57,6 +57,21 @@
   les trois prochain jours.
 
 ## Mercredi ( Objectif => Gérer une connexion et une session)
+* Stand up, restitution sur Ajax
+* Correction Live programming de l'exercice de Lundi
+* Découverte des sessions
+  * Répondez aux questions suivantes:
+    * Qu'est-ce qu'une session en php?
+    * Comment démarrer et détruire une session?
+    * Comment peut-on enregistrer/récupérer des valeurs de session?
+    * Où et sous quelle forme sont sauvegardées physiquement les sessions?
+  * Exercice 1:
+    * Faire une page php qui lance une session et qui ajoute la variable de session nombre de passage: nb_passage.
+    * Cette variable sera incrémentée à chaque passage et affichée
+    * Testez avec des F5
+
+
+
 
 
 ## Jeudi
