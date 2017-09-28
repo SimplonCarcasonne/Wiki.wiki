@@ -1,5 +1,3 @@
-# Semaine 05
-
 ## Objectifs
 * Découverte des objets en Javascript
 * Découverte des bases de données avec Mysql

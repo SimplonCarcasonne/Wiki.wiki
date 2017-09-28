@@ -1,5 +1,3 @@
-# Semaine 3
-
 ## Objectifs
 * Se familiariser avec le CSS
 * Découvrir les framework CSS

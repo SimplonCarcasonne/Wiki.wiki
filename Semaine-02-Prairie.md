@@ -1,5 +1,3 @@
-# Semaine 2
-
 ## Objectifs
 * Se familiariser avec la méthode Simplon
 * Découvrir le développement web et des process "the hard way"

@@ -1,5 +1,3 @@
-# Semaine 1
-
 ## Objectifs
 
 * Apprendre à rechercher des informations #LEARNING BY DÉMERDEZ VOUS

@@ -1,5 +1,3 @@
-# Semaine 00 Rentrée
-
 ## Objectifs:
 
 - Se familiariser avec la méthodologie Simplon

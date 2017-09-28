@@ -1,5 +1,3 @@
-# Semaine 04
-
 ## Objectifs
 * Etre plus à l'aise avec le langage Javascript
 * Boucles

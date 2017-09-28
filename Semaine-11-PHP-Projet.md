@@ -1,5 +1,3 @@
-# Semaine 05
-
 ## Objectifs
 
 

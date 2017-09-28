@@ -1,5 +1,3 @@
-# Semaine 09
-
 ## Objectifs
 * PHP
   * Validation formulaire coté client et coté serveur

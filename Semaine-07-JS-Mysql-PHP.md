@@ -1,5 +1,3 @@
-# Semaine 07
-
 ## Objectifs
 
 ***

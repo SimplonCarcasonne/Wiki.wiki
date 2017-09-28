@@ -1,5 +1,3 @@
-# Semaine 08
-
 ## Objectifs
 * BDD:
   * Création tables avec clefs primaire et secondaires

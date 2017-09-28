@@ -1,5 +1,3 @@
-# Semaine 12
-
 ## Objectifs
 
 
