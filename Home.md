@@ -11,3 +11,7 @@ Carcassonne 2017/2018:
 * [Semaine 07 - JS Mysql PHP](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-07-JS-Mysql-PHP)
 * [Semaine 08 - PHP Mysql](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-08-PHP-Mysql)
 * [Semaine 09 - PHP Mysql JS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-09-PHP-Mysql-JS)
+* [Semaine 10 - Ajax Node](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-10-Ajax-Node)
+* [Semaine 11 - PHP Mysql JS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-11-PHP-Projet)
+* [Semaine 12 - PHP Mysql JS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-12-PHP-Projet)
+* [Semaine 13 - PHP Mysql JS](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-13-PHP-Projet-Pedago)
