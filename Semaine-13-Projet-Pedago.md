@@ -1,5 +1,3 @@
-# Semaine 13
-
 ## Objectifs
 - Ecoute du besoin d'un client
 - Interraction avec un client
