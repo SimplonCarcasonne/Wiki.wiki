@@ -25,7 +25,7 @@
 
 ## Vendredi
 - Restitution Dev fest Toulouse
-- Présentations projets
-- Github pour le travail en groupe, la pullrequest
+- Révisions, Learning by Teaching
+- Veille
 
 
