@@ -21,10 +21,11 @@
 ## Jeudi
 
 ### 1) GIT, Supprimer les derniers commits
-- Cas d'utilisation: Vous vous appercevez que un ou plusieurs des derniers commit sont à supprimer, vous désirez donc revenir en arrière. Faites un git log pour savoir jusqu'à quel commit vous voulez revenir, copiez le commit sur lequel vous voulez revenir. Puis lancer la commande suivante "git reset --hard <numéro de commit>"
+- Cas d'utilisation: Vous vous appercevez que un ou plusieurs des derniers commit sont à supprimer, vous désirez donc revenir en arrière. Faites un git log pour savoir jusqu'à quel commit vous voulez revenir, copiez le commit sur lequel vous voulez revenir. Puis lancer la commande suivante "git reset --hard <numéro de commit>". Attention cela à supprimé les commits en local, à cette étape vous pouvez toujours les récupérer grace au dépot distant ( git pull). Si vous voulez valider cette suppression il va valloir pousser votre branche de manière forcée ( car le dépot distant est en avance sur vous ), voici la commande "git push origin master --force" ( Attention maintenant les commit sont vraiment supprimés à la fois en local et sur le repo)
 - Commandes utilisées:
   - git log
   - git reset --hard <numéro de commit>
+  - git push origin master --force
 
 ### 2) GIT, Le remisage
 - [Le remisage](https://git-scm.com/book/fr/v1/Utilitaires-Git-Le-remisage)
