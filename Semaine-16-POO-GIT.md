@@ -41,8 +41,24 @@
 ### 3) POO, Initiation
 - [Graphikart](https://www.grafikart.fr/formations/programmation-objet-php)
 - Ecoute ensemble de plusieurs chapitres suivi de commentaires et cas pratiques.
+- Présentation de l'Heritage avec une approche UML
+  - Définition de UML: [Unified Modeling Language]("https://fr.wikipedia.org/wiki/UML_(informatique)")
+  - Présentation de la modélisation d'une classe
+    - Zone1: Titre de la classe
+    - Zone2: Propriétés avec visiblité ( +, #, -) et types
+    - Zone3: Methodes avec visibilité (+, #, )
+  - Modélisation effectives au tableau de deux classes Velo et Voiture mise cote à cote ( prévoir espace pour la classe mère dans un second temps). Demander aux élèves d'ajouter quelques caractéristiques ( propriétés) et comportements ( methodes ) associés.
+  - Demander aux apprenants ce qu'ils peuvent observer:
+    - Similarité de certains attributs, methodes
+    - Ce sont tous les deux des véhicules
+  - Introduire à l'héritage qui va permettre de factoriser les éléments communs
+  - Montrer comment implémenter le Diagramme de classe en php
+    - Un fichier par classe
+    - Faire des require_once pour ne pas inclure les fichiers en double
+    - Introduction au mot clef PHP extends pour mettre en place le mécanisme d'heritage
+    - Demander aux apprenants de réaliser l'implémentation du modèle et de le tester
 
 ## Vendredi
-- POO
-- Déjeuner avec la team Carcassonen et Jean-François Kappes
+- POO: Actions pédagogiques menées par Jordan
+- Déjeuner avec la team Carcassonne et Jean-François Kappes
 
