@@ -19,20 +19,29 @@
     - public static nbVoiture = 0;
 
 ## Jeudi
-### GIT, Le remisage
-- [Le remisage](https://git-scm.com/book/fr/v1/Utilitaires-Git-Le-remisage)
-  - Cas d'utilisation: Vous êtes entrain de travailler sur votre branche et quelqu'un vous demande de réaliser un fix rapidement sur master. Vous n'êtes pas en état de commiter votre travail sur votre branche actuelle du coup vous allez mettre de coté temporairement ce travail ( git stash ), passser sur master pour faire le fix rapidement le commiter et le pusher, puis vous revenez sur votre branche et vous récupérer votre travail avec "git stash pop"
-  - Commandes utilisées:
-    - git stash
-    - git stash pop
-### GIT: Supprimer les derniers commits
+
+### 1) GIT, Supprimer les derniers commits
 - Cas d'utilisation: Vous vous appercevez que un ou plusieurs des derniers commit sont à supprimer, vous désirez donc revenir en arrière. Faites un git log pour savoir jusqu'à quel commit vous voulez revenir, copiez le commit sur lequel vous voulez revenir. Puis lancer la commande suivante "git reset --hard <numéro de commit>"
 - Commandes utilisées:
   - git log
   - git reset --hard <numéro de commit>
 
-### POO: Initiation
+### 2) GIT, Le remisage
+- [Le remisage](https://git-scm.com/book/fr/v1/Utilitaires-Git-Le-remisage)
+- Cas d'utilisation: Vous êtes entrain de travailler sur votre branche et quelqu'un vous demande de réaliser un fix rapidement sur master. Vous n'êtes pas en état de commiter votre travail sur votre branche actuelle du coup vous allez mettre de coté temporairement ce travail ( git stash ), passser sur master pour faire le fix rapidement le commiter et le pusher, puis vous revenez sur votre branche et vous récupérer votre travail avec "git stash pop"
+- Commandes utilisées:
+  - git stash
+  - git stash pop
+- Réalisation par binome d'un scénario pour expliquer à un public et en live programming, l'utilité et le fonctionnement du remisage.
+- Présentation en live programming d'un ou deux scénarios
+
+
+
+### 3) POO, Initiation
 - [Graphikart](https://www.grafikart.fr/formations/programmation-objet-php)
+- Ecoute ensemble de plusieurs chapitres suivi de commentaires et cas pratiques.
 
 ## Vendredi
+- POO
+- Déjeuner avec la team Carcassonen et Jean-François Kappes
 
