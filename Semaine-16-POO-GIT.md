@@ -59,6 +59,10 @@
     - Demander aux apprenants de réaliser l'implémentation du modèle et de le tester
 
 ## Vendredi
-- POO: Actions pédagogiques menées par Jordan
+- Matin: POO, Particularités de l'héritage
+  - Redéfinition du constructeur dans la classe fille
+  - Redéfinition de méthode ( exemple avertisseur ) en live programming
+  - Notion de méthode abstraite
 - Déjeuner avec la team Carcassonne et Jean-François Kappes
+- Après-midi: POO, Actions pédagogiques menées par Jordan l'après midi
 
