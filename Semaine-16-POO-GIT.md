@@ -26,7 +26,7 @@
       - git stash
       - git stash pop
   - Supprimer les derniers commits
-    - Vous vous appercevez que un ou plusieurs des derniers commit sont à supprimer, vous désirez donc revenir en arrière. Faites un git log pour savoir jusqu'à quel commit vous voulez revenir, copiez le commit sur lequel vous voulez revenir. Puis lancer la commande suivante "git reset --hard <numéro de commit>"
+    - Cas d'utilisation: Vous vous appercevez que un ou plusieurs des derniers commit sont à supprimer, vous désirez donc revenir en arrière. Faites un git log pour savoir jusqu'à quel commit vous voulez revenir, copiez le commit sur lequel vous voulez revenir. Puis lancer la commande suivante "git reset --hard <numéro de commit>"
     - Commandes utilisées:
       - git log
       - git reset --hard <numéro de commit>
