@@ -1,6 +1,6 @@
 ## Objectifs
 - Présentation d'une réalisation professionelle
-- Initiation à la POO
+- Initiation à la POO et UML
 - Approfondissement outils et methodes GIT
 
 
@@ -38,7 +38,7 @@
 
 
 
-### 3) POO, Initiation
+### 3) POO, Initiation Heritage et diagramme de classe UML
 - [Graphikart](https://www.grafikart.fr/formations/programmation-objet-php)
 - Ecoute ensemble de plusieurs chapitres suivi de commentaires et cas pratiques.
 - Présentation de l'Heritage avec une approche UML
