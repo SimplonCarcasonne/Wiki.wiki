@@ -14,15 +14,15 @@ Ferié
 
 ## Jeudi
 ### Exercice1: Le Polymorphisme ou Redéfinission de méthode
-1.Ajouter les méthodes publiques suivante à la classe Voiture
+1. Ajouter les méthodes publiques suivante à la classe Voiture
   - demarerMoteur()
   - eteindreMoteur()
   - passerVitesse(numéroVitesse)
   - debrayer()
   - embrayer()
-2.Ajouter la methode publique suivante à la classe Velo
+2. Ajouter la methode publique suivante à la classe Velo
   - pedaler()
-3.Testez vos méthodes
+3. Testez vos méthodes
   - Pour chaque méthode des deux classes filles faire un affichage de ce qu'elles font: exemple echo "J'embraiye" pour embrayer.
   - Instancier une Voiture et un Vélo puis utiliser les méthodes pour voir leur bon fonctionnement.
 4.Création d'une méthode abstraite dans la classe mère
