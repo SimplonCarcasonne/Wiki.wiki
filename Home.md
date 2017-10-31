@@ -16,3 +16,4 @@ Carcassonne 2017/2018:
 * [Semaine 12 - PHP Projet](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-12-PHP-Projet)
 * [Semaine 13 - PHP Projet Pedago](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-13-PHP-Projet-Pedago)
 * [Semaine 16 - POO GIT](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-16-POO-GIT)
+* [Semaine 17 - POO](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-17-POO)
