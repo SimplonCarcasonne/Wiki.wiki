@@ -32,7 +32,7 @@ Ferié
 5. Implémenter une méthode abstraite
   - Redéfinissez la methode avancer() dans les classes filles avec leurs implémentations propres ( On ne fait pas avancer de la même manière une voiture et un vélo)
   - Essayer maintenant d'instancier une Voiture et un Vélo et utiliser leur méthode avancer();
-  - Faite un tableau qui contient 5 véhicules ( par exemple trois vélo et de voiture) puis parcourez ce tableau de Véhicule en faisant avancer chaque item. Ce dernier exemple illustre bien la notion de Polymorphisme ( qui veut dire en Latin: Poly=Plusieurs et Morphisme=Forme). Vous venez de traiter ( faire avancer ) les items d'un tableau de Véhicule qui ont plusieurs forme: Vélo ou Voiture et chaque Véhicule réagit différement suivant qu'il est une Voiture ou un Vélo.
+  - Faite un tableau qui contient 5 véhicules ( par exemple trois vélos et deux voitures) puis parcourez ce tableau de Véhicule en faisant avancer chaque item. Ce dernier exemple illustre bien la notion de Polymorphisme ( qui veut dire en Latin: Poly=Plusieurs et Morphisme=Forme). Vous venez de traiter ( faire avancer ) les items d'un tableau de Véhicule qui ont plusieurs forme: Vélo ou Voiture et chaque Véhicule réagit différement suivant qu'il est une Voiture ou un Vélo.
 
 ### Exercice2:
 1. Un nouveau modèle d'héritage
