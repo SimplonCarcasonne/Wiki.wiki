@@ -44,11 +44,29 @@ Ferié
     - Enfin les methodes parler()
   - Testez en instanciant des objets et en appelant la methode.
 2. Une collection d'objets
-  - Imaginez maintenant une nouvelle classe Annimalerie qui accueillera des chiens et des chats.
+  - Imaginez maintenant une nouvelle classe Animalerie qui accueillera des chiens et des chats.
   - Concevez en UML cette nouvelle classe avec les attributs et méthodes qui vous semblent utiles.
   - Appelez le formateur avant de passer à l'implémentation.
 
 
 
 ## Vendredi
+### Live coding
+- Réalisation de l'Animalerie en live coding
+
+### Présentation des différents types d'association:
+- Composition: L'objet composant fait parti uniquement de l'objet hote et est lié à son cycle de vie. Exemple: le Chassis d'une Voiture
+- Agregation: L'objet agrégé fait parti de l'objet hote mais peut faire parti d'autres hotes, il n'est pas lié au cycle de vie de l'objet hote. Exemple les roues d'une voiture.
+- Association: L'objet associé ne fait pas parti à proprement parler de l'objet hote mais entretien une relation avec lui, il n'est pas non plus lié au cycle de vie de l'objet hote. Exemple le conducteur d'une voiture.
+
+### Action 1: Faites le diagramme de Classe UML de la Voiture
+- Avec un heritage
+- Avec une composition
+- Avec une agregation
+- Avec une association
+- Pour les trois associations n'oubliez pas de définir les cardinalités.
+
+### Action 2: Etude fonctionnement Requete/Reponse HTTP
+
+
 
