@@ -70,6 +70,7 @@ Ferié
 - le Constructeur et le Destructeur
   - Le Constructeur __construct() est appelé automatiquement lorsque vous instanciez un objet: obj = new MyObjet();
   - Le Destructeur __destruct() est appelé automatiquement lorsque l'objet est détruit: unset(obj);
+- Le Cycle de vie d'un objet
   - Afin de visualiser le cycle de Vie de l'objet mettez un echo "Construction de l'objet" dans le __construct() et echo "Destruction de l'objet" dans le __destruct().
   - Dans l'index.php ( ou le lieu ou vous allez utiliser la classe) faites une instanciation suivi d'une destruction ( avec la fonction unset(obj) ). Répetez ces deux opérations une fois. Regardez le résultat.
   - Maintenant commentez les deux lignes unset et regardez le résultat. Donnez une explication.
