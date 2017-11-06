@@ -5,7 +5,7 @@
 ***
 
 ## Lundi
-### Passage de paramètre par valeur et par reference
+### Passage de paramètre par valeur et par reference avec le langage Javascript
 1. Exemple de passage de parametre primitif (une string)
 - Sans executer ce code javascript lisez-le et devinez la valeur qui sera affichée, nottez-la.
 - Exécutez le code et vérifiez le résultat.
@@ -39,7 +39,10 @@ console.log(x);
 - Qu'est ce qu'un passage par valeur?
 - Qu'est ce qu'un passage par reference?
 
+4. Ecrivez un code pour tester le passage d'un parametre de type objet en javascript. La question est un objet passé en parametre est-il passé par valeur ou par réference?
 
+
+### Passage de paramètre par valeur et par reference avec le langage PHP
 
 
 
