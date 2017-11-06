@@ -43,6 +43,14 @@ console.log(x);
 
 
 ### Passage de paramètre par valeur et par reference avec le langage PHP
+1. Testez la même choses en PHP:
+- Avec les types primitifs ( int, string)
+- Avec un tableau
+- Avec un objet
+
+2. Conclusion en groupe
+
+
 
 
 
