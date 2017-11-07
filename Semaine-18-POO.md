@@ -120,11 +120,11 @@ $tabChantier = [
 - Classe ChantierManager qui contiendra un tableau de chantier
 - Classe Chantier qui contiendra les informations d'un chantier
 
-2. Implementation des classes en PHP
+3. Implementation des classes en PHP
 
-3. Creez les instances de Chantier à partir du tableau
+4. Creez les instances de Chantier à partir du tableau
 
-4. Faire une methode displayListeChantierHTML()
+5. Faire une methode displayListeChantierHTML()
 La méthode doit parcourir le tableau et faire en sorte de générer le Html suivant pour avoir des sections pour chaque année.
 ``` html
 <h1>Listing des chantiers</h1>
