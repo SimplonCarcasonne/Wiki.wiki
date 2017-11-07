@@ -125,8 +125,22 @@ $tabChantier = [
 3. Creez les instances de Chantier à partir du tableau
 
 4. Faire une methode displayListeChantierHTML()
+La méthode doit parcourir le tableau et faire en sorte de générer le Html suivant pour avoir des sections pour chaque année.
 ``` html
-<h1>Année 1999</h1>
+<h1>Listing des chantiers</h1>
+<h2>Année 1999</h2>
+<table>
+  <tr><th>Mois</th><th>Nom Chantier</th></tr>
+  <tr><td>Janvier</td><td>Chantier de monsieur dupont'</td></tr>
+  <tr><td>Mars</td><td>Reparation toiture</td></tr>
+  <tr><td>Juillet</td><td>Entretien jardin</td></tr>
+</table>
+<h2>Année 2000</h2>
+<table>
+  <tr><th>Mois</th><th>Nom Chantier</th></tr>
+  <tr><td>Mars</td><td>Transport materiel</td></tr>
+  <tr><td>Avril</td><td>Peinture</td></tr>
+</table>
 ```
 
 
