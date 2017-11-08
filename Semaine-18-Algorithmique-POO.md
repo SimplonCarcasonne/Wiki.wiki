@@ -143,10 +143,19 @@ La méthode doit parcourir le tableau et faire en sorte de générer le Html sui
 </table>
 ```
 
-
-
 ## Mercredi
-
+### Algorithmique
+- On s'arrete jusqu'à ce que tout le monde ait le déclic
+  - Voir plusieurs approches
+    - Plusieurs témoignage de personne qui sont arrivées à résoudre le probleme
+    - Explication par différent biais
+    - Explications individuelles
+    - Décomposition du probleme pour une approche progressive
+- Pour ceux qui ont assimilés
+  - Learning by teaching: transmettre sa compréhension à d'autres.
+  - Approfondissement par d'autres exercices
+    - Algorithme de recherche simple
+    - Recherche Dichotomique
 
 ## Jeudi
 
