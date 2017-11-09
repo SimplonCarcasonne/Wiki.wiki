@@ -105,7 +105,29 @@ console.log(x);
   - Importance du silence
     - On va essayer de passer deux fois 1h15 en silence sur le problème de l'algo de Tri, personne ne parle, pour ne pas déconcentrer les autres. Personne ne dit s'il a fini ou pas, on cache sa joie! Quand vous pensez avoir fini vous m'envoyez votre code pour que je le teste et le valide et vous donne un exercice suivant.
 
-### Algo, un cas plus concret
+
+
+## Mercredi
+### Algorithmique
+- On s'arrete sur l'algo de tri jusqu'à ce que tout le monde ait le déclic
+  - Voir plusieurs approches
+    - Plusieurs témoignage de personne qui sont arrivées à résoudre le probleme
+    - Explication par différent biais
+    - Explications individuelles
+    - Décomposition du probleme pour une approche progressive
+- Pour ceux qui ont assimilés
+  - Learning by teaching: transmettre sa compréhension à d'autres.
+  - Approfondissement par d'autres exercices
+    - (Liste d'exercices)[http://pise.info/algo/enonces5.htm]
+    - Algorithme de recherche simple
+    - Recherche Dichotomique
+
+
+## Jeudi
+-On continue sur la lancée, objectif tout le monde a le déclic de la gymnastique alogrithmique.
+
+## Vendredi
+### Algo en PHP, un cas concret issu du projet SPH
 1. Soit le tableau suivant à insérer dans une page php:
 ``` javascript
 $tabChantier = [
@@ -126,6 +148,7 @@ $tabChantier = [
 
 5. Faire une methode displayListeChantierHTML()
 La méthode doit parcourir le tableau et faire en sorte de générer le Html suivant pour avoir des sections pour chaque année.
+
 ``` html
 <h1>Listing des chantiers</h1>
 <h2>Année 1999</h2>
@@ -142,26 +165,6 @@ La méthode doit parcourir le tableau et faire en sorte de générer le Html sui
   <tr><td>Avril</td><td>Peinture</td></tr>
 </table>
 ```
-
-## Mercredi
-### Algorithmique
-- On s'arrete jusqu'à ce que tout le monde ait le déclic
-  - Voir plusieurs approches
-    - Plusieurs témoignage de personne qui sont arrivées à résoudre le probleme
-    - Explication par différent biais
-    - Explications individuelles
-    - Décomposition du probleme pour une approche progressive
-- Pour ceux qui ont assimilés
-  - Learning by teaching: transmettre sa compréhension à d'autres.
-  - Approfondissement par d'autres exercices
-    - Algorithme de recherche simple
-    - Recherche Dichotomique
-
-## Jeudi
-
-
-## Vendredi
-
 
 
 
