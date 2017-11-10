@@ -128,7 +128,7 @@ console.log(x);
 
 ## Vendredi
 ### Algo en Javascript, un cas concret issu du projet SPH
-1. Soit le tableau suivant à insérer dans un script JS:
+1. Soit le tableau (odonné par année) suivant à insérer dans un script JS:
 ``` javascript
 tabChantier = [
   [1999, 'Janvier' 'Chantier de monsieur dupont'],
