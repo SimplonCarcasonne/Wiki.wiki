@@ -127,10 +127,10 @@ console.log(x);
 -On continue sur la lancée, objectif tout le monde a le déclic de la gymnastique alogrithmique.
 
 ## Vendredi
-### Algo en PHP, un cas concret issu du projet SPH
-1. Soit le tableau suivant à insérer dans une page php:
+### Algo en Javascript, un cas concret issu du projet SPH
+1. Soit le tableau suivant à insérer dans un script JS:
 ``` javascript
-$tabChantier = [
+tabChantier = [
   [1999, 'Janvier' 'Chantier de monsieur dupont'],
   [1999, 'Mars', 'Réparation toiture'],
   [1999, 'Juillet', 'Entretien jardin'],
@@ -138,15 +138,8 @@ $tabChantier = [
   [2000, 'Avril', 'Peinture']
 ];
 ```
-2. Constituez le diagramme de classe UML
-- Classe ChantierManager qui contiendra un tableau de chantier
-- Classe Chantier qui contiendra les informations d'un chantier
 
-3. Implementation des classes en PHP
-
-4. Creez les instances de Chantier à partir du tableau
-
-5. Faire une methode displayListeChantierHTML()
+2. Faire une fonction displayListeChantierHTML( tab )
 La méthode doit parcourir le tableau et faire en sorte de générer le Html suivant pour avoir des sections pour chaque année.
 
 ``` html
