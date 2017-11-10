@@ -127,7 +127,7 @@ console.log(x);
 -On continue sur la lancée, objectif tout le monde a le déclic de la gymnastique alogrithmique.
 
 ## Vendredi
-### 1) Algo en Javascript, un cas concret issu du projet SPH
+### I. Algo en Javascript, un cas concret issu du projet SPH
 1. Soit le tableau (odonné par année) suivant à insérer dans un script JS:
 ``` javascript
 tabChantier = [
