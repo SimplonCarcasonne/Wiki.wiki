@@ -1,5 +1,6 @@
 ## Objectifs
-
+- Vue d'ensemble de la POO en PHP
+- Introduction à l'organisation du code en MVC: Modèle Vue Controleur
 
 ***
 

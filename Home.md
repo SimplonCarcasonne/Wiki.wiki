@@ -18,4 +18,4 @@ Carcassonne 2017/2018:
 * [Semaine 16 - POO GIT](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-16-POO-GIT)
 * [Semaine 17 - POO](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-17-POO)
 * [Semaine 18 - Algorithmique POO](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-18-Algorithmique-POO)
-* [Semaine 19 - Algorithmique POO MVC](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-19-Algorithmique-POO-MVC)
+* [Semaine 19 - POO MVC](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-19-POO-MVC)
