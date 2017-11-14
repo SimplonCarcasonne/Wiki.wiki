@@ -37,18 +37,45 @@
 
 ## Mardi
 ### I. Affectation par valeur et par reference
-1. Variables simples ( string, int... )
+1. Variables simples ( string, int... ) => Passage par valeur
 ``` php
 $str1 = "Pierre";
 $str2 = $str1;
+$str2 = "Jean";
 
+echo $str1; //Affiche Pierre
+echo $str2; //Affiche Jean
 ```
-2. Tableaux
+- Conclusion: $str2 et $str1 sont bien deux variables distinctes.
+- Pour forcer un passage par reference: $str2 = &$str1
+
+2. Tableaux => Passage par valeur
 ``` php
+$tab1 = [1,2,3];
+$tab2 = $tab1;
+$tab2[0] = 8;
+
+echo $tab1; //Affiche [1,2,3]
+echo $tab2; //Affiche [8,2,3]
 ```
-3. Objets
+- Conclusion $tab1 et $tab2 sont bien deux variables distinctes.
+- Pour forcer un passage par reference: $tab2 = &$tab1
+
+3. Objets => Passage par reference
 ``` php
+$pers1 = new Personne("Pierre");
+$pers2 = $pers1;
+$pers2->setPrenom("Jean");
+
+echo $pers1->getPrenom(); //Affiche Jean
+echo $pers2->getPrenom(); //Affiche Jean
 ```
+- Conclusion $pers1 et $pers2 font référence au même objet. On dit que $pers2 est un alias de $pers1.
+- Pour forcer la création d'un nouvel objet:
+  - $pers2 = clone $pers1
+  - Attention aux objets contenus dans Personne qui seront passés par défaut par reference. Si le traitement voulu est de copier ces propriétés par valeur il faudra le préciser dans la méthode magique __clone().
+
+
 
 
 
