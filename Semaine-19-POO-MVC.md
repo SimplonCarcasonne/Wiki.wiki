@@ -131,6 +131,8 @@ foreach($tabVoiture as $key => $voiture) {
 }
 ```
 
+5. Testez votre code pour voir si la prise en compte de la modification des couleurs s'est bien passée. Si non essayez de comprendre pourquoi...
+
 
 
 ## Mercredi
