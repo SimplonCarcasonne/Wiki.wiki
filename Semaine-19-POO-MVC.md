@@ -73,9 +73,63 @@ echo $pers2->getPrenom(); //Affiche Jean
 - Conclusion $pers1 et $pers2 font référence au même objet. On dit que $pers2 est un alias de $pers1.
 - Pour forcer la création d'un nouvel objet:
   - $pers2 = clone $pers1
-  - Attention aux objets contenus dans Personne qui seront passés par défaut par reference. Si le traitement voulu est de copier ces propriétés par valeur il faudra le préciser dans la méthode magique __clone().
+  - Attention aux objets contenus dans Personne qui seront passé par défaut par reference. Si le traitement voulu est de copier ces propriétés par valeur il faudra le préciser dans la méthode magique __clone().
 
+### II. Exercice: Gérer le passage par valeur en cascade d'un objet.
+1. Soit les classes suivantes:
+``` php
+class ApparenceVoiture
+{
+  private $couleur = "blanc";
+  private $isVitreTeintes = false;
+}
 
+class ManuelEntretien
+{
+  private $nbKmVidange = 15000;
+  private $nbKmDistribution = 100000;
+  private $nbYearGazAirConditionne = 5;
+}
+
+class Voiture
+{
+  private $marque;
+  private $serie;
+  private $puissance;
+  private $year;
+
+  private $manuelEntretien;
+  private $apparence;
+}
+```
+2. Pour chaque classe définissez les accesseurs ( getters et setters) et un constructeur
+
+3. Utilisez les classes
+- Instanciez un ManuelEntretien et une ApparenceVoiture
+- Instanciez une Voiture en passant en passant les parametres nécéssaires.
+
+4. Creez d'autres voiture par clonage pour ne pas répeter l'initialisation de tous les parametres:
+- Vous devez créer d'autres instances de Voiture qui soient des copies de l'instance précédente, la seule chose qui changera est la couleur. Voici comment pourrait se faire cette tache, testez:
+``` php
+$voiture1 = new Voiture("BMW", "Serie 3", 200, 2017);
+
+$voiture2 = clone $voiture1;
+$voiture2->getApparence()->setCouleur("Bleu");
+
+$voiture3 = clone $voiture1;
+$voiture3->getApparence()->setCouleur("Verte");
+
+$voiture4 = clone $voiture1;
+$voiture4->getApparence()->setCouleur("Rouge");
+
+//On met les voitures dans un tableau
+$tabVoiture = [$voiture1, $voiture2, $voiture3, $voiture4];
+
+//On affiche toutes les couleurs de chaque voiture:
+foreach($tabVoiture as $key => $voiture) {
+  echo "Couleur voiture ".$key.": ".$voiture->getApparence()->getCouleur();
+}
+```
 
 
 
