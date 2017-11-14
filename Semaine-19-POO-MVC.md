@@ -34,7 +34,22 @@
   - Tester au fur et à mesure
 
 
+
 ## Mardi
+### I. Affectation par valeur et par reference
+1. Variables simples ( string, int... )
+``` php
+$str1 = "Pierre";
+$str2 = $str1;
+
+```
+2. Tableaux
+``` php
+```
+3. Objets
+``` php
+```
+
 
 
 ## Mercredi
