@@ -18,6 +18,12 @@
   - [Tutos sur le site de Symfony](https://symfony.com/doc/current/index.html)
 
 ## Mercredi
+- Création d'une Entité et mapping avec une table de base de données
+  - [Tuto en anglais](https://symfony.com/doc/current/doctrine.html)
+  - Voici les étapes:
+    1. Créez un projet vierge
+    2. Définissez un nom, user et pwd pour la base de données associée au projet dans le fichier parameters.yml
+
 
 
 ## Jeudi
