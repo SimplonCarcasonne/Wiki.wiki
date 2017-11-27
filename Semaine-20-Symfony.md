@@ -47,39 +47,11 @@
       - Bien sur la commande CRUD doit être utilisée avec précaution, souvent les interfaces pour modifier les entitées seront réalisées par le dévelopeur sur mesure pour correspondre exactemment au besoin du client.
 
 ## Jeudi
-- N'hésitez pas à refaire l'exercice de Mercredi en partant de 0
-- Faite du Learning by teaching pour ceux qui en ont besoin
+- Refaire l'exercice de Mercredi en partant de 0
 
 
 ## Vendredi
-- N'hésitez pas à refaire l'exercice de Mercredi en partant de 0
 - Faite du Learning by teaching pour ceux qui en ont besoin
-- Approfondissement par binome des sujets suivants ( un sujet par binome à présenter en liveprogramming à l'ensemble):
-  1. Le Routing
-    - Comment on défini le routing en YML
-    - Comment on défini le routing en Annotations
-    - Démo en Annotations pour la suite de la présentation
-    - Comment on défini un bloc de route au niveau de la classe controleur
-    - Comment on défini une route simple pour une action de controleur
-    - Comment on défini une route avec parametres
-    - Présentation de la commande symfony debug:router
-
-  2. Le Modèle
-    - Paramétrage de la base de données associée au projet
-    - Création d'un objet metier dans une Entité
-    - Génération de la table correspondante
-
-  3. la Vue
-    - Comment appeler une vue depuis le controleur en lui passant des parametres
-    - Comment utiliser ces parametres de puis le template twig
-      - Comment on affiche un objet
-      - Comment on affiche une collection d'objet dans un tableau
-    - Comment le template utilise le layout
-
-  4. le Controleur
-    - On accèe à l'action du controleur par une route
-    - Comment accéder à des parametres dans la route
-    - Comment accéder à des parametres http ( après le ? dans l'url) avec l'objet Request
-    - Interoger une entité et transmettre des valeurs à la vue. La glue
+- Live programming sur l'exercice de Mercredi
 
 
