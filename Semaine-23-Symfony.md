@@ -1,0 +1,55 @@
+## Objectifs
+- Symfony
+  - Pratique pour création d'un projet fonctionnel de A à Z
+
+***
+
+## Lundi
+- Définition du projet de gestion d'une pizzeria
+
+## Mardi
+1. Diagramme de classe
+	- User ( firstName, lastName, phoneNumber, address, zipCode )
+	- Purchase ( date, totalPrice )
+	- Product ( name, price )
+	- Ingredient ( name, stockPrice )
+
+2. Générer entités User et Purchase puis les tables correspondantes
+	- Utiliser le générateur symfony doctrine:generate:entity
+	- Paramétrer le lien d'association one to many en mode bidirectionnel en vous inspirant de la [documentation symfony](https://symfony.com/doc/3.3/doctrine/associations.html)
+	- Utiliser les annotations pour renommer les noms des tables et colonnes
+		- pour User: usr_... 
+		- pour Purchase: pur_... 
+		- Remarque: pour les id nommer les usr_oid et pur_oid
+	- Générer les tables correspondantes doctrine:schema:update
+	- Vérifier dans mysql la bonne création des tables
+	
+## Mercredi
+3. Génération automatique du CRUD ( Creation, Read, Update, Delete ) pour faire un espace d'administration
+	- Utiliser la commande: doctrine:generate:crud (qui prend en parametre l'entité)
+	- Lorsque l'invite de commande vous proposera une route préfixez cette route par admin/
+		- admin/user
+		- admin/purchase
+	- Verifiez toutes les routes qui ont été générées pour le CRUD: bin/console debug:router
+	- Testez ces routes dans votre navigateur: 
+		- pour la création d'entités Utilisateur puis Purchase
+		- pour la visualisation
+		- pour l'edition
+		- pour la suppression
+	- Regardez les fichiers controleurs et vues qui ont été générés par ces commandes
+	- Quelques considérations:
+		- Le fait d'avoir préfixé par admin vous rappelera que toutes les routes qui commencent par admin ont été générées et ne doivent être accessible que pour un profil admin.
+		- Le générateur crud doit être utilisé précautioneusement, tous les projets n'en n'on pas forcément besoin, cela reste intéressant pour faire des tests d'utilisation.
+		
+4. Générer l'entité Product puis la table correspondante
+	- Paramétrer le lien "many to many" en mode unidirectionnel en vous inspirant de la [doc doctrine](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/reference/association-mapping.html)
+	- Générer la table correspondante et constatez la génération automatique de la table d'association qui fait le lien entre Purchase et Product.
+
+## Jeudi
+
+## Vendredi
+	
+	
+	
+
+
