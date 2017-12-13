@@ -44,7 +44,14 @@
 4. Générer l'entité Product puis la table correspondante
 	- Paramétrer le lien "many to many" en mode unidirectionnel en vous inspirant de la [doc doctrine](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/reference/association-mapping.html)
 	- Générer la table correspondante et constatez la génération automatique de la table d'association qui fait le lien entre Purchase et Product.
-
+  - renommer la table d'association générée en npp_nn_pur_pro
+    - la première ligne indique qu'on est sur une table nn
+    - le premier p pour purchase
+    - le deuxieme p pour product
+    - _nn_ pour visualiser qu'il s'agit d'une table nn
+    - pur pour purchase
+    - pro pour product
+    
 ## Jeudi
 
 ## Vendredi
