@@ -53,6 +53,12 @@
     - pro pour product
     
 ## Jeudi
+- Avant de passer au point 4 sur le projet principal, faire un projet sand box ( bac à sable ) que vous appelez sb_m2m (sand box many to many)
+- Créez une entité Purchase et une entité Product
+- Faire l'association en many to many en vous inspirant de la [doc doctrine](http://docs.doctrine-project.org/projects/doctrine-orm/en/latest/reference/association-mapping.html)
+- Générer les tables correspondante: normalement une table d'association va apparaitre en plus des table Purchase et Product, cette table permet d'établir le lien entre la commande ( Purchase ) et tous les produits de la commande ( Product )
+- Symfony est suffisament intelligent pour savoir qu'il faut créer cette table d'association mais dans notre cas nous souhaitons maintenant ajouter une quantité associé au produit. Hors comme la table a été généré sans entité nous n'avons pas la main pour ajouter la propriété quantité. La solution qui est indiquée dans la doc est de créer nous même l'entité d'association (PurchaseProduct) et de faire une liaison one to many entre Purchase et PurchaseProduct, puis une liaison many to one entre PurchaseProduct et Product. 
+- Générer les tables puis tester en faisant un crud
 
 ## Vendredi
 	
