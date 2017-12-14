@@ -64,6 +64,10 @@
 		- Faire Une liaison one to many bidirectionelle entre Purchase et PurchaseProduct
 		- Faire Une liaison many to one unidirectionelle entre PurchaseProduct et Product
 - Générer les tables puis tester en faisant un crud
+	- Générer le crud pour chaque entité
+	- Testez et n'oubliez pas les 2 erreurs courantes:
+		- Absence de getteurs/setteurs: correction en lancant la commande doctrine:generate:entities sur les entités concernées.
+		- Absence de convertisseur string sur les classes: correction en ajoutant la fonction __toString() sur les entités concernées.
 
 ## Vendredi
 	
