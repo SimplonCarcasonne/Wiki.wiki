@@ -70,7 +70,44 @@
 		- Absence de convertisseur string sur les classes: correction en ajoutant la fonction __toString() sur les entités concernées.
 
 ## Vendredi
+- Finaliser le modèle de l'application pizza
+	- Entités et relations
+	- Tables associées
+- Découverte 1: Intégration et utilisation du [Bundle de gestion des fixtures](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html)
+- Découverte 2: Intégration du FosUserBundle au projet pizza avec:
+	- modification des noms de colones de la fosuser table pour s'adapter à notre norme: exemple à adapter et compléter:
+	``` php
+	/**
+	* @ORM\Entity
+	* @ORM\Table(name="uti_utilisateur")
+	*
+	* @ORM\AttributeOverrides({
+	*      @ORM\AttributeOverride(name="id",
+	*          column=@ORM\Column(
+	*              name     = "uti_oid",
+	*              type     = "integer"
+	*          )
+	*      ),
+	*      @ORM\AttributeOverride(name="username",
+	*          column=@ORM\Column(
+	*              name     = "uti_username"
+	*          )
+	*      ),
+	*      @ORM\AttributeOverride(name="usernameCanonical",
+	*          column=@ORM\Column(
+	*              name     = "uti_username_canonical"
+	*          )
+	*      ),
+	* ...
+	*/
+	class User extends BaseUser
+	{
+		...
+	}
+	```
+	- Comment mettre en place un role administrateur qui seul à accès aux routes admin/ .
 	
+
 	
 	
 
