@@ -74,6 +74,8 @@
 	- Entités et relations
 	- Tables associées
 - Découverte 1: Intégration et utilisation du [Bundle de gestion des fixtures](https://symfony.com/doc/master/bundles/DoctrineFixturesBundle/index.html)
+	- Installation du bundle
+	- Création des jeux de données
 - Découverte 2: Intégration du FosUserBundle au projet pizza avec:
 	- modification des noms de colones de la fosuser table pour s'adapter à notre norme: exemple à adapter et compléter:
 	``` php
