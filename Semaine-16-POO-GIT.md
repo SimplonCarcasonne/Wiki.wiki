@@ -47,7 +47,7 @@
     - Zone1: Titre de la classe
     - Zone2: Propriétés avec visiblité ( +, #, -) et types
     - Zone3: Methodes avec visibilité (+, #, )
-  - Modélisation effectives au tableau de deux classes Velo et Voiture mise cote à cote ( prévoir espace pour la classe mère dans un second temps). Demander aux élèves d'ajouter quelques caractéristiques ( propriétés) et comportements ( methodes ) associés.
+  - Modélisation effectives au tableau de deux classes: Velo et Voiture mise cote à cote ( prévoir espace pour la classe mère dans un second temps). Demander aux élèves d'ajouter quelques caractéristiques ( propriétés) et comportements ( methodes ) associés.
   - Demander aux apprenants ce qu'ils peuvent observer:
     - Similarité de certains attributs, methodes
     - Ce sont tous les deux des véhicules

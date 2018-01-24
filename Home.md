@@ -22,3 +22,4 @@ Carcassonne 2017/2018:
 * [Semaine 20 - Symfony](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-20-Symfony)
 * [Semaine 21 - Symfony](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-21-Symfony)
 * [Semaine 23 - Symfony](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-23-Symfony)
+* [Semaine 31 - API REST](https://github.com/SimplonCarcasonne/Wiki/wiki/Semaine-31-API-REST)
