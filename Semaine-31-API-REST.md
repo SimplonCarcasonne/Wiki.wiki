@@ -11,15 +11,12 @@
 ## Mercredi
     
 ## Jeudi
-1. Pendant 1h chercher les informations suivantes:
+1. Pendant 30 mn chercher les informations suivantes:
 	- API
 		- Définition
 		- A quoi cela sert
-	- Citez des exemples de clients HTTP
-	- Citez des exemples de serveurs HTTP
-	- De quoi est composée une Requete HTTP?
-	- De quoi est composée une Réponse HTTP?
-	- Une requete HTTP est composée entre autre d'une méthode ou verbe, voici les 4 méthodes les plus utilisée, Donnez en face de chacune dans lequel des cas entre parenthese on doit utiliser ( Création, Suppression, Consultation, Modification d'une ressource):
+		- Trouver des exemples d'API existantes
+	- Une requete HTTP est composée entre autre d'une méthode ou verbe, vous connaissez déja GET et POST, Dans le développement d'API on utilise 4 méthodes, Donnez en face de chacune dans lequel des cas entre parenthese on doit utiliser ( Création, Suppression, Consultation, Modification d'une ressource):
 		- POST
 		- PUT
 		- GET
