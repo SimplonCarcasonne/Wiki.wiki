@@ -1,6 +1,7 @@
 ## Objectifs
 - Miste en oeuvre compétence C5 de la certification Développeur Logiciel
 	- Mise en place d'une API REST minimaliste
+	- Consomation de l'API avec React JS
 
 ***
 
@@ -34,6 +35,9 @@
 	- [How To Create A Simple REST API in PHP? Step By Step Guide!](https://www.codeofaninja.com/2017/02/create-simple-rest-api-in-php.html)
 
 ## Vendredi
+1. Exercice de consommation de l'API avec React JS
+	- [React CRUD Tutorial – JavaScript Programming – Step By Step Guide!](https://www.codeofaninja.com/2016/07/react-crud-tutorial.html)
+
 
 	
 
