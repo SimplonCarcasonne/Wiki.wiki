@@ -20,7 +20,7 @@
 	- MPD ( Modèle physique de données):
 		- On représente les tables avec leur nom réel
 			- L'entité "Utilisateur" devient uti_utilisateur
-			- L'entité "Habite" devient nua_nn_uti_adr
+			- L'entité "Habite" qui relie Utilisateur et Adresse devient nua_nn_uti_adr
 		- On garde les flèches du MLD
 - Exercices
 	- [Exercices avec corrigés](http://pise.info/modelisation/enonces.htm)
