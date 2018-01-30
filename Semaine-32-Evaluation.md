@@ -38,7 +38,7 @@
 	- Afficher un reporting qui permet de voir toutes les courses qu'a effectué un chauffeur avec l'adresse de départ et l'adresse d'arrivée
 
 
-1. Modélisation de la base de données
+1. Modélisation de la base de données ( Voir révision du Lundi ci-dessus )
 	- MCD
 	- MLD
 	- MPD
