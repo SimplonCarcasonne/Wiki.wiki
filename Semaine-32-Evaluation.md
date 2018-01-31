@@ -62,7 +62,7 @@
 	
 ## Mercredi
 ### Projet de pré-évaluation (suite)
-- [Voici un exemple de réalisation](https://github.com/SimplonCarcasonne/reportingTaxi/)
+- [Voici un exemple de réalisation du reportingTaxi](https://github.com/SimplonCarcasonne/reportingTaxi/)
     
 ## Jeudi
 ### Projet d'évaluation
