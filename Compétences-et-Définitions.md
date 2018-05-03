@@ -33,6 +33,45 @@
 - Gérer l'intégrité avec les contraintes
 	- Clef primaire ( assure l'unicité )
 	- Clef étrangère ( assure l'intégrité référentielle )
+### Base de données Avancé
+- Quelle sont les quatres types de requetes SQL que l'on peut faire sur une base de données?
+	- INSERT, SELECT, UPDATE, DELETE
+- Quelles sont les quatre types de requetes SQL pour la gestion de la structure de la base de données?
+	- CREATE, ALTER, DROP
+- Qu'appelle t-on une fonction d'agrégation, citez des exemples?
+	- Une fonction d'agrégation permet de donner un résultat agrégé fruit d'un calcul sur plusieurs lignes.
+	- Exemples de fonctions d'agrégations: SUM, MIN, AVG, COUNT
+- Quelle clause permet la mise en oeuvre d'une agrégation ( regroupement ) en SQL?
+	- GROUP BY
+	- Cette clause permet de définir sur quelle(s) colonne(s) on souhaite établir l'agrégation.
+- A quoi sert un index?
+	- A accéder directement à l'élément recherché. Evite le FULL SCAN...
+- Sur quelle colonne l'index est-il créé automatiquement?
+	- Sur la clef primaire
+- Quand faut il ajouter des index sur d'autres colonnes que la clef primaire?
+	- Pour optimiser le temps de recherche dés lors que la colonne est souvent utilisée en critère de recherche
+- Qu'est ce qu'une contrainte et qu'est-ce qu'elle permet?
+	- Une contrainte n’est autre qu’une règle impérative ne devant en aucun cas être violée
+	- Les contraintes permetent d'assurer l'intégrité de la base de données
+- Que font les contraintes suivantes: 
+	- NOT NULL : Signifie que la colonne doit obligatoirement contenir une valeur
+	- UNIQUE: Signifie qu'il ne doit pas y avoir deux valeurs identiques, NULL n'est pas pris en compte par cette contrainte
+	- PRIMARY KEY 
+		- La colonne est à la fois UNIQUE et NOT NULL et bénéficie de la création d'un index. 
+		- La Clef primaire sert à identifier de manière unique et rapide une ligne.
+- Qu'est-ce que l'intégrité référentielle?
+	- L'intégrité référentielle sert à empêcher la suppression d'une ligne d'une table si celle-ci est référencée dans une autre table. 
+	- Exemple: Je ne peux pas supprimer un utilisateur si celui ci est référencé dans la table commande car la commande se retrouverait à référencer un utilisateur qui n'existe plus.
+- Par quelles contraintes assurent t-on l'intégrité référentielle?
+	- Grace à la contrainte FOREIGN KEY qui permet de définir qu'une colonne fait référence à une PRIMARY KEY d'une autre table
+- Que se passe t-il si j'essaie de supprimer une ligne qui est référencée par une autre ligne?
+	- Le SGBD va bloquer la suppression et générer une Exception
+- Comment faire pour supprimer une ligne si celle-ci est référencée par une ou plusieurs autres lignes?
+	- Il faut d'abord supprimer les lignes qui dépendent ( ou référencent ) la ligne que l'on veut supprimer au départ.
+	- Exemple: Si je veux supprimer un utilisateur et que celui-ci est référencé par plusieurs commandes, je dois d'abord supprimer toute les commande qui référence cet utilisateur avant de pouvoir supprimer l'utilisateur.
+- Y a t-il un mécanisme qui permet de supprimer automatiquement toutes les dépendances à une entité?
+	- Oui ON DELETE CASCADE permet la suppression des dépendances en cascade.
+	- exemple de déclaration dans la table com_commande: FOREIGN KEY (usr_oid) REFERENCES usr_user (usr_oid) ON DELETE CASCADE
 		
 ## C4: Développer une interface utilisateur ( Frontend et Backend )
 ### En respectant les spécifications: les maquettes et le fonctionnel
