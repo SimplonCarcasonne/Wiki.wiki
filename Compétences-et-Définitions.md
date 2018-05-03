@@ -1,10 +1,10 @@
 ## C1: Maquetter une application
-- Les écrans
+### Les écrans
 	- wireframe
 		- Définition: Représentation graphique d'une interface avec des dessins
 	- mock-up
 		- Définition: Représentation graphique exact, telle que voulue en réel, inclus la charte graphique
-- Le fonctionnel
+### Le fonctionnel
 	- Vous pouvez utiliser ou inventer tout types de représentations graphiques ou diagrammes pour décrire le fonctionnement de votre application.
 	
 ## C2: Concevoir une base de données
@@ -130,7 +130,9 @@
 	
 ## Compétences Bonnes Pratiques ( Best Practice ) d'ingéniérie
 - Avantages d'un Framework MVC ( Symfony par exemple )
-	
+
+- Le Versionning ( Git et Github )
+
 - Tests unitaires ( phpunit )
 	- Un test unitaire est un test automatisé d'une fonctionalité de votre application.
 	- Ces tests doivent être joué ( exécuté ) automatiquement avant chaque mise en production pour s'assurer que les évolutions réalisées n'ont pas engendré de regression sur les anciennes fonctionnalités
