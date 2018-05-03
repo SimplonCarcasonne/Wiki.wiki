@@ -33,7 +33,7 @@
 - Gérer l'intégrité avec les contraintes
 	- Clef primaire ( assure l'unicité )
 	- Clef étrangère ( assure l'intégrité référentielle )
-### Base de données Avancé
+### Questions/Réponses sur la base de données
 - Quelle sont les quatres types de requetes SQL que l'on peut faire sur une base de données?
 	- INSERT, SELECT, UPDATE, DELETE
 - Quelles sont les quatre types de requetes SQL pour la gestion de la structure de la base de données?
