@@ -1,4 +1,4 @@
-- C1: Maquetter une application
+## C1: Maquetter une application
 	- Les écrans
 		- wireframe
 			- Définition: Représentation graphique d'une interface avec des dessins
@@ -6,7 +6,7 @@
 			- Définition: Représentation graphique exact, telle que voulue en réel, inclus la charte graphique
 	- Le fonctionnel
 		- Vous pouvez utiliser ou inventer tout types de représentations graphiques ou diagrammes pour décrire le fonctionnement de votre application.
-- C2: Concevoir une base de données
+## C2: Concevoir une base de données
 	- Merise ( ou modèle Entité-Association )
 		- MCD ( Modèle Conceptuel de Données )
 			- Entité
@@ -19,7 +19,7 @@
 		- Diagramme de classe 
 			- On peut représenter les tables sous forme de classe 
 			- C'est une alternative à Merise ( Modèle Entité Association )
-- C3: Mettre en place une base de données
+## C3: Mettre en place une base de données
 	- Connaissance des outils d'accès à la base
 		- Client ligne de commande
 		- Client Web: phpMyAdmin
@@ -31,7 +31,7 @@
 		- Gérer l'intégrité avec les contraintes
 			- Clef primaire ( assure l'unicité )
 			- Clef étrangère ( assure l'intégrité référentielle )
-- C4: Développer une interface utilisateur ( Frontend et Backend )
+## C4: Développer une interface utilisateur ( Frontend et Backend )
 	- En respectant les spécifications: les maquettes et le fonctionnel
 	- En suivant les bonnes pratiques de développement
 		- Conception et POO
@@ -61,7 +61,7 @@
 			- ORM: Doctrine, DQL
 			- SQL via PDO si on n'utilise pas d'ORM
 		- Template Engine ( Moteur de template ): Twig
-- C5: Développer des composants d'accès aux données ( Backend )
+## C5: Développer des composants d'accès aux données ( Backend )
 	- Avec la Couche Modèle dans un framework MVC
 		- Repository avec les fonctions par défaut fournis par l'ORM
 		- Repository avec les fonctions que vous aurez définies grace au DQL ( Doctrine Query Language )
@@ -78,7 +78,7 @@
 			- FOSRestBundle: Mise en place d'une API Rest dans les règles de l'Art
 			- NelmioApiDocBundle: Génère automatiquement la doc et le formulaire de test de vos API
 			- JMSSerializerBundle: Facultatif mais plus puissant que le serializer fourni par défaut par Symfony
-- C6: Développer des pages web en lien avec une base de données
+## C6: Développer des pages web en lien avec une base de données
 	- Librairie d'accès au données: PDO, activation dans php.ini
 	- Ouvrir une connexion
 	- Créer une requête SQL avec parametres ( pour sécuriser )
@@ -106,21 +106,21 @@
 			- Formulaire soumis ( qui elle même peut se décliner en deux états )
 				- Données soumises valide ( dans quel cas on met un message de succès ou on redirige vers une page de succès )
 				- Données soumises non valide ( dans quel cas on décris quelles données ne sont pas valide et pourquoi )
-- C7: Mettre en œuvre une solution de gestion de contenu ou e-commerce
+## C7: Mettre en œuvre une solution de gestion de contenu ou e-commerce
 	- Savoir mettre en place un CMS ( Content Management System )
 	- Téléchargement
 	- Installation
 	- Parametrage
 	- Ajout de modules ( Addons, Plugins )
 	- (ou) Avec un framework MVC, Symfony par exemple, en utilisant un bundle ( pour ne pas réinventer la roue )
-- C8: Développer une application simple de mobilité numérique
+## C8: Développer une application simple de mobilité numérique
 	- Site responsive
-- C9: Utiliser l’anglais dans son activité professionnelle en informatique
+## C9: Utiliser l’anglais dans son activité professionnelle en informatique
 	- Ecrit
 	- Oral
 	- Connaitre le language technique
 	
-- Compétences Bonnes pratiques d'ingéniérie
+## Compétences Bonnes Pratiques ( Best Practice ) d'ingéniérie
 	- Avantages d'un Framework MVC ( Symfony par exemple )
 		
 	- Tests unitaires ( phpunit )
@@ -221,7 +221,7 @@
 				- Injection de dépendance: Permet d'injecter à la volé un service dans un objet
 				- ...
 
-- Compétences Méthodologie de travail
+## Compétence Méthodologie de gestion de projet
 	- Cycle en V
 		- Ancienne manière de faire très souvent encore en vigueur malgré les nombreuses limites
 		- Consiste à développer l'ensemble du projet sur un seul cycle qui peut durer jusqu'à plus d'un an
