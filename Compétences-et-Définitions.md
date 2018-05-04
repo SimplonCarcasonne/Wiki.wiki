@@ -42,7 +42,7 @@
 	- Une fonction d'agrégation permet de donner un résultat agrégé fruit d'un calcul sur plusieurs lignes.
 	- Exemples de fonctions d'agrégations: SUM, MIN, AVG, COUNT
 	- Exemple de requête d'agrégation qui donne pour chaque rubrique le nombre de produit, le prix moyen, maxi et mini:
-	```
+	``` sql
 	SELECT 
 	rub.rub_libelle, 
 	COUNT(*) as "Nombre de produit", 
