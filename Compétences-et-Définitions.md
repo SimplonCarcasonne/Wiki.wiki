@@ -158,10 +158,10 @@
 	- Permet de s'assurer du type de données passé en parametre ( chaine/number )
 	- exemple: 
 	``` php
-	$sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s', $email, $password);
+	$sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s'", $email, $password);
 	```
 	``` php
-	$sql = sprintf("select * from uti_utilisateur where uti_oid = %d, $uti_oid );
+	$sql = sprintf("select * from uti_utilisateur where uti_oid = %d", $uti_oid );
 	``` 
 - requetes préparées
 		- Une autre alternative moins utilisé que vous pouvez regarder.
