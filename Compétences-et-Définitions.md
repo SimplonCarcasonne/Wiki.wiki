@@ -5,17 +5,17 @@
 - mock-up
 	- Définition: Représentation graphique exact, telle que voulue en réel, inclus la charte graphique
 ### Le fonctionnel
-- Vous pouvez utiliser ou inventer tout types de représentations graphiques ou diagrammes pour décrire le fonctionnement de votre application.
+- Vous pouvez utiliser ou inventer tout types de représentations graphiques ou diagrammes pour décrire le fonctionnement de votre application avec l'enchainement des écrans.
 	
 ## C2: Concevoir une base de données
 ### Merise ( ou modèle Entité-Association )
 - MCD ( Modèle Conceptuel de Données )
-	- Entité
-	- Association
-	- Cardinalités ( One To Many, Many To Many )
+	- Entité ( Utilisateur, Adresse ... )
+	- Association ( Situer )
+	- Cardinalités ( One To Many, Many To Many ... )
 - MPD ( Modèle Physique de Données )
-	- Exemple normalisation tables d'entité: uti_utilisateur , adr_adresse
-		- Exemple normalisation table d'association (ou table NN): nua_nn_uti_adr
+	- Exemple de normalisation de tables d'entité: uti_utilisateur , adr_adresse
+	- Exemple de normalisation de table d'association (ou table NN): nua_nn_uti_adr
 ### UML ( Unified Modeling Language )
 - Diagramme de classe 
 	- On peut représenter les tables sous forme de classe 
@@ -72,8 +72,14 @@
 - Y a t-il un mécanisme qui permet de supprimer automatiquement toutes les dépendances à une entité?
 	- Oui ON DELETE CASCADE permet la suppression des dépendances en cascade.
 	- exemple de déclaration dans la table com_commande: FOREIGN KEY (usr_oid) REFERENCES usr_user (usr_oid) ON DELETE CASCADE
+- Qu'est-ce qu'une transaction?
+	- Une transaction permet de s'assurer qu'un traitement ( composé de plusieurs requêtes de modification) a soit été exécuté totalement soit pas du tout.
+	- Exemple typique: Une transaction financière.
+		- Le traitement d'une transaction financière est au moins composé de deux requêtes: le débit du compte à débiter et le credit du compte à créditer
+		- Imaginez qu'une transaction soit lancé et que le débit soit bien effectué puis à cause d'une panne de courrant le crédit n'a pas été effectué. L'approche transactionnelle permet de s'assurer que cela n'arrive pas.
+		- Une transaction oblige la vérification que toute les requêtes aient bien été effectuées avant de la valider. Si une seule est en échec alors tout est annulé.
 		
-## C4: Développer une interface utilisateur ( Frontend et Backend )
+## C4: Développer une interface utilisateur ( Frontend et Backend ) 
 ### En respectant les spécifications: les maquettes et le fonctionnel
 ### En suivant les bonnes pratiques de développement
 - Conception et POO
@@ -124,28 +130,29 @@
 		
 ## C6: Développer des pages web en lien avec une base de données
 ### Librairie d'accès au données: PDO, activation dans php.ini
-### Ouvrir une connexion
-### Créer une requête SQL avec parametres ( pour sécuriser )
-- sécuriser la requête ( Eviter les injections SQL )
-	- mysql_real_escape_string()
-		- Permet d'échapper les caractères dangereux
-		- Exemple: $email = mysql_real_escape_string($_POST['email']);
-	- sprintf()
-		- Permet de s'assurer du type de données passé en parametre ( chaine/number )
-		- exemple: 
-			- $sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s', $email, $password);
-			- $sql = sprintf("select * from uti_utilisateur where uti_oid = %d, $uti_oid );
-	- requetes préparées
+### Ouvrir une connexion en php
+### Créer une requête SQL avec parametres ( pour sécuriser et éviter les injections SQL)
+- mysql_real_escape_string()
+	- Permet d'échapper les caractères dangereux
+	- Exemple: $email = mysql_real_escape_string($_POST['email']);
+- sprintf()
+	- Permet de s'assurer du type de données passé en parametre ( chaine/number )
+	- exemple: 
+		- $sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s', $email, $password);
+		- $sql = sprintf("select * from uti_utilisateur where uti_oid = %d, $uti_oid );
+- requetes préparées
 		- Une autre alternative moins utilisé que vous pouvez regarder.
-- CRUD
-	- Create
-	- Read
-	- Update
-	- Delete
-### Parcourir un résultat et l'afficher
-### Faire un formulaire pour envoyer des données
-- Validation des données
-- Les Deux états
+		
+### Parcourir un résultat de requête en PHP et l'afficher dans un tableau HTML
+
+### CRUD
+- Create: Formulaire de création d'une ligne
+- Read: Lecture d'une ou plusieurs lignes
+- Update: Mise à jour d'une ligne
+- Delete: Suppression d'une ligne
+
+### Faire un formulaire pour envoyer des données au serveur
+- Les Deux états d'un Formulaire
 	- Première Consultation
 	- Formulaire soumis ( qui elle même peut se décliner en deux états )
 		- Données soumises valide ( dans quel cas on met un message de succès ou on redirige vers une page de succès )
@@ -161,6 +168,8 @@
 
 ## C8: Développer une application simple de mobilité numérique
 - Site responsive
+	- En utilisant les grilles et les classes Bootstrap
+	- Ou En utilisant les mediaqueries
 	
 ## C9: Utiliser l’anglais dans son activité professionnelle en informatique
 - Ecrit
@@ -169,8 +178,19 @@
 	
 ## Compétences Bonnes Pratiques ( Best Practice ) d'ingéniérie
 ### Avantages d'un Framework MVC ( Symfony par exemple )
+- Un code clair et évolutif: Grace au modèle MVC qui sépare les fonctions principales en trois couches
+	- Modèle: S'occupe de tout ce qui se rapproche de la base de données: entité, repository, SQL ou DQL. Inclus aussi les formulaires et les services métiers.
+	- Vue: S'occupe de tout ce qui est lié à l'affichage: Layout, Template, HTML, CSS, Twig
+	- Controleur: C'est le Chef d'orchestre, on y accède par la route qui y est associé. Lui s'occupe d'intérroger  le Modèle et de transmettre les données à la Vue puis renvoyer une réponse.
+- Travail en équipe: Chaque développeur qui connait le framework peut être très vite opérationnel car l'organisation est uniforme
+- La réutilisabilité: Grace au système de Bundle qui permet de partager et réutiliser des composants externes
+- Gain de productivité: Le framework fourni une boite à outils avec beaucoup de fonctionalités, ainsi "on ne réinvente pas la roue".
 
 ### Le Versionning ( Git et Github )
+- Sécurise la sauvegarde les étapes de développement
+- Permet de partager son code avec d'autres
+- Permet un travail sécurisé en équipe grace au systeme de merge et la gestion des conflits
+- Permet de déployer son travail en production
 
 ### Tests unitaires ( phpunit )
 - Un test unitaire est un test automatisé d'une fonctionalité de votre application.
@@ -179,6 +199,7 @@
 - On estime qu'une bonne couverture de code par les tests unitaires est de l'ordre de 80% de code couvert.
 - On estime que les tests unitaires consomme 20% du temps de développement ( temps à prévoir quand on fait une estimation)
 - L'idéal quand on peut se le permettre est de travailler en TDD ( Test Driven Development ) ou Développment piloté par les tests. Dans ce cas on écrit les tests avant de commencer le développement.
+
 ### POO
 - Les Bases
 	- Classe 
