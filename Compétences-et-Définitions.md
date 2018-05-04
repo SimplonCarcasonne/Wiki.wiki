@@ -150,12 +150,19 @@
 ### Créer une requête SQL avec parametres ( pour sécuriser et éviter les injections SQL)
 - mysql_real_escape_string()
 	- Permet d'échapper les caractères dangereux
-	- Exemple: $email = mysql_real_escape_string($_POST['email']);
+	- Exemple: 
+	``` php
+	$email = mysql_real_escape_string($_POST['email']);
+	``` 
 - sprintf()
 	- Permet de s'assurer du type de données passé en parametre ( chaine/number )
 	- exemple: 
-		- $sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s', $email, $password);
-		- $sql = sprintf("select * from uti_utilisateur where uti_oid = %d, $uti_oid );
+	``` php
+	$sql = sprintf("select * from uti_utilisateur where uti_email = '%s' and uti_pwd = '%s', $email, $password);
+	```
+	``` php
+	$sql = sprintf("select * from uti_utilisateur where uti_oid = %d, $uti_oid );
+	``` 
 - requetes préparées
 		- Une autre alternative moins utilisé que vous pouvez regarder.
 		
