@@ -34,13 +34,29 @@
 	- Clef primaire ( assure l'unicité )
 	- Clef étrangère ( assure l'intégrité référentielle )
 ### Questions/Réponses sur la base de données
-- Quelle sont les quatres types de requetes SQL que l'on peut faire sur une base de données?
+- Quelle sont les quatres types de requetes SQL que l'on peut faire sur les données?
 	- INSERT, SELECT, UPDATE, DELETE
-- Quelles sont les quatre types de requetes SQL pour la gestion de la structure de la base de données?
+- Quelles sont les trois types de requetes SQL pour la gestion de la structure de la base de données?
 	- CREATE, ALTER, DROP
 - Qu'appelle t-on une fonction d'agrégation, citez des exemples?
 	- Une fonction d'agrégation permet de donner un résultat agrégé fruit d'un calcul sur plusieurs lignes.
 	- Exemples de fonctions d'agrégations: SUM, MIN, AVG, COUNT
+	- Exemple de requête d'agrégation qui donne pour chaque rubrique le nombre de produit, le prix moyen, maxi et mini:
+	```
+	SELECT 
+	rub.rub_libelle, 
+	COUNT(*) as "Nombre de produit", 
+	AVG(pro.pro_prix) as "Prix moyen",
+	MAX(pro.pro_prix) as "Prix maxi",
+	MIN(pro.pro_prix) as "Prix mini"
+	FROM
+	pro_produit pro,
+	rub_rubrique rub
+	WHERE
+	pro.rub_oid = rub.rub_oid
+	GROUP BY
+	rub.rub_libelle
+	```
 - Quelle clause permet la mise en oeuvre d'une agrégation ( regroupement ) en SQL?
 	- GROUP BY
 	- Cette clause permet de définir sur quelle(s) colonne(s) on souhaite établir l'agrégation.
